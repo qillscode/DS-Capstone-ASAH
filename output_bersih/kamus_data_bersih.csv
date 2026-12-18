@@ -1,0 +1,41 @@
+file,kolom,tipe,deskripsi,aturan_catatan
+transaksi_bersih,item_id,int,ID item transaksi (PK),unik
+transaksi_bersih,transaction_id,int,ID header transaksi,FK -> transaksi
+transaksi_bersih,tanggal,date,Tanggal transaksi,2026-05-01..2026-10-31
+transaksi_bersih,jam,string HH:MM:SS,Jam transaksi,HANYA valid jika jam_valid=True
+transaksi_bersih,jam_valid,bool,Apakah jam bisa dipakai analisis,False pada batch digitalisasi buku lama
+transaksi_bersih,hari,string,Nama hari (Inggris),
+transaksi_bersih,bulan,string YYYY-MM,Periode bulan,
+transaksi_bersih,is_weekend,bool,Sabtu/Minggu,
+transaksi_bersih,is_legacy_batch,bool,Transaksi hasil input buku lama,"notes mengandung 'buku lama'; pelanggan dummy, 1 trx = 1 item"
+transaksi_bersih,customer_id,int,ID pelanggan,FK -> customer_bersih; 1 = Pelanggan Umum
+transaksi_bersih,customer_name,string,Nama pelanggan,sintetis
+transaksi_bersih,employee_id_item,Int64,ID stylist pengerja item,FK -> staff
+transaksi_bersih,stylist,string,Nama stylist,
+transaksi_bersih,treatment_type,string,SINGLE atau PACKAGE,
+transaksi_bersih,treatment_id,Int64,ID treatment (SINGLE),NA jika PACKAGE atau tidak dikenal
+transaksi_bersih,treatment_title,string,Nama treatment,"'Transaksi Buku - ...' = legacy, bukan menu"
+transaksi_bersih,treatment_package_id,Int64,ID paket (PACKAGE),
+transaksi_bersih,paket_title,string,Nama paket bundling,
+transaksi_bersih,kategori_layanan,string,Kategori analitik,Rambut/Badan/Facial Acne/Facial Brightening/PAKET/LEGACY/TIDAK DIKENAL
+transaksi_bersih,price,float (Rp),Harga item,> 0
+transaksi_bersih,komisi_persen,float,Persentase komisi stylist dari master treatment,0/5/10/15; NA untuk paket
+transaksi_bersih,komisi_rp,float (Rp),price x komisi_persen/100,NA untuk PACKAGE (aturan komisi paket belum didefinisikan)
+transaksi_bersih,payment_method,string,CASH / QRIS / TRANSFER,
+transaksi_bersih,notes,string,Catatan transaksi (lowercase),
+transaksi_bersih,price_fixed,bool,Harga item hasil imputasi,
+transaksi_bersih,actual_price_dikoreksi,bool,Total transaksi induk dikoreksi saat cleaning,
+transaksi_bersih,treatment_tidak_dikenal,bool,SINGLE tapi treatment_id tidak ada di master,jangan dipakai untuk analisis menu
+demand_harian_kategori,tanggal,date,Tanggal,periode non-legacy; grid lengkap (hari tanpa transaksi = 0)
+demand_harian_kategori,kategori_layanan,string,Kategori layanan / PAKET,
+demand_harian_kategori,jumlah_item,int,Jumlah item terjual,target forecasting
+demand_harian_kategori,omzet,float (Rp),Total harga item,
+demand_harian_kategori,is_weekend,bool,Sabtu/Minggu,fitur
+demand_harian_kategori,split,string,train / test,split berbasis waktu (30 hari terakhir = test)
+agregat_harian,tanggal,date,Tanggal,seluruh periode
+agregat_harian,n_transaksi,int,Jumlah transaksi,
+agregat_harian,omzet,float (Rp),Total actual_price,
+agregat_harian,rata_rata_tiket,float (Rp),omzet / n_transaksi,
+agregat_harian,n_stylist,int,Jumlah stylist unik bertugas,
+agregat_harian,hari,string,Nama hari,
+agregat_harian,is_weekend,bool,Sabtu/Minggu,

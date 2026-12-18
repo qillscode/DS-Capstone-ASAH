@@ -1,0 +1,251 @@
+customer_id,customer_name,first_visit,last_visit,recency_days,frequency,monetary,avg_spend_per_visit,median_gap_days,hari_favorit,porsi_kunjungan_weekend,kategori_favorit,R_score,F_score,M_score,RFM_score,segmen
+116,Maya Handayani,2026-07-03,2026-10-24,7,12,927000.0,77250.0,11.0,Sabtu,0.5,Perawatan Rambut,4,5,5,455,Champions
+123,Lestari Utami,2026-06-27,2026-10-26,5,9,810000.0,90000.0,14.5,Minggu,0.44,Perawatan Rambut,5,5,5,555,Champions
+72,Zahra Oktaviani,2026-07-10,2026-10-30,1,8,747000.0,93375.0,15.0,Jumat,0.25,Perawatan Facial Brightening & Anti Aging,5,5,5,555,Champions
+147,Ratna Kusuma,2026-07-02,2026-10-24,7,9,702000.0,78000.0,15.0,Sabtu,0.44,Perawatan Rambut,4,5,5,455,Champions
+214,Putri Pratiwi,2026-08-06,2026-10-26,5,6,700000.0,116667.0,17.0,Kamis,0.33,Perawatan Rambut,5,5,5,555,Champions
+71,Lestari Permata,2026-07-19,2026-10-24,7,7,683000.0,97571.0,12.5,Minggu,0.43,Perawatan Rambut,4,5,5,455,Champions
+95,Tia Oktaviani,2026-06-27,2026-10-27,4,8,635000.0,79375.0,14.0,Kamis,0.38,Perawatan Rambut,5,5,5,555,Champions
+18,Mega Handayani,2026-06-26,2026-10-24,7,10,623000.0,62300.0,13.0,Minggu,0.6,Perawatan Rambut,4,5,5,455,Champions
+80,Dewi Fauziah,2026-07-03,2026-10-21,10,7,615000.0,87857.0,18.5,Jumat,0.29,Perawatan Rambut,4,5,5,455,Champions
+96,Rina Ananda,2026-07-16,2026-10-24,7,5,600000.0,120000.0,27.0,Sabtu,0.6,Perawatan Badan,4,4,5,445,Champions
+242,Annisa Handayani,2026-07-03,2026-10-27,4,8,586000.0,73250.0,13.0,Kamis,0.25,Perawatan Rambut,5,5,5,555,Champions
+236,Wulan Azzahra,2026-07-25,2026-10-29,2,8,562000.0,70250.0,14.0,Kamis,0.5,Perawatan Rambut,5,5,5,555,Champions
+139,Wulan Wulandari,2026-06-19,2026-10-31,0,10,542000.0,54200.0,10.0,Sabtu,0.3,Perawatan Rambut,5,5,5,555,Champions
+51,Khadijah Syahputri,2026-06-25,2026-10-29,2,6,540000.0,90000.0,14.0,Kamis,0.17,Perawatan Rambut,5,5,5,555,Champions
+85,Tia Lestari,2026-08-16,2026-10-21,10,5,505000.0,101000.0,17.0,Rabu,0.2,Perawatan Badan,4,4,5,445,Champions
+42,Zahra Ananda,2026-08-07,2026-10-30,1,5,502000.0,100400.0,22.5,Jumat,0.0,Perawatan Rambut,5,4,5,545,Champions
+53,Nadia Oktaviani,2026-06-27,2026-10-26,5,6,490000.0,81667.0,24.0,Rabu,0.33,Perawatan Rambut,5,5,5,555,Champions
+89,Mega Ananda,2026-07-01,2026-10-31,0,7,483000.0,69000.0,13.0,Jumat,0.29,Perawatan Rambut,5,5,5,555,Champions
+127,Eka Safitri,2026-07-06,2026-10-21,10,5,480000.0,96000.0,17.5,Kamis,0.0,Perawatan Rambut,4,4,5,445,Champions
+228,Ratna Handayani,2026-06-17,2026-10-25,6,7,472000.0,67429.0,15.5,Minggu,0.29,Perawatan Rambut,4,5,5,455,Champions
+124,Khadijah Oktaviani,2026-07-19,2026-10-28,3,5,460000.0,92000.0,18.5,Minggu,0.4,Perawatan Rambut,5,4,5,545,Champions
+32,Annisa Ananda,2026-08-05,2026-10-21,10,6,455000.0,75833.0,14.0,Rabu,0.17,Perawatan Rambut,4,5,5,455,Champions
+12,Hana Ananda,2026-07-14,2026-10-27,4,7,435000.0,62143.0,15.0,Rabu,0.29,Perawatan Rambut,5,5,5,555,Champions
+101,Wulan Azzahra,2026-07-01,2026-10-25,6,7,435000.0,62143.0,13.0,Minggu,0.57,Perawatan Rambut,4,5,5,455,Champions
+100,Tia Safitri,2026-08-09,2026-10-22,9,8,426000.0,53250.0,8.0,Selasa,0.25,Perawatan Rambut,4,5,5,455,Champions
+158,Khadijah Pratiwi,2026-07-28,2026-10-31,0,5,420000.0,84000.0,27.5,Minggu,0.6,Perawatan Rambut,5,4,5,545,Champions
+23,Laila Wulandari,2026-06-28,2026-10-30,1,6,382000.0,63667.0,15.0,Jumat,0.33,Perawatan Rambut,5,5,4,554,Champions
+136,Indah Oktaviani,2026-08-06,2026-10-30,1,6,367000.0,61167.0,15.0,Kamis,0.17,Perawatan Rambut,5,5,4,554,Champions
+5,Rina Syahputri,2026-07-15,2026-10-28,3,7,362000.0,51714.0,13.5,Rabu,0.14,Perawatan Rambut,5,5,4,554,Champions
+146,Mega Kusuma,2026-06-26,2026-10-25,6,5,355000.0,71000.0,28.5,Minggu,0.8,Perawatan Rambut,4,4,4,444,Champions
+191,Annisa Ananda,2026-07-20,2026-10-31,0,5,345000.0,69000.0,21.5,Minggu,0.6,Perawatan Rambut,5,4,4,544,Champions
+149,Aisyah Rahmawati,2026-07-13,2026-10-26,5,8,338000.0,42250.0,12.0,Senin,0.12,Perawatan Rambut,5,5,4,554,Champions
+220,Dewi Handayani,2026-07-18,2026-10-27,4,5,338000.0,67600.0,15.5,Jumat,0.4,Perawatan Rambut,5,4,4,544,Champions
+91,Zahra Fauziah,2026-08-11,2026-10-29,2,5,337000.0,67400.0,21.0,Kamis,0.2,Perawatan Rambut,5,4,4,544,Champions
+110,Aisyah Handayani,2026-08-11,2026-10-31,0,5,320000.0,64000.0,18.0,Minggu,0.8,Perawatan Rambut,5,4,4,544,Champions
+120,Hana Fauziah,2026-07-26,2026-10-24,7,7,313000.0,44714.0,16.0,Minggu,0.57,Perawatan Rambut,4,5,4,454,Champions
+201,Rizka Ananda,2026-07-02,2026-10-23,8,6,312000.0,52000.0,21.0,Jumat,0.5,Perawatan Rambut,4,5,4,454,Champions
+159,Laila Wulandari,2026-08-12,2026-10-31,0,5,302000.0,60400.0,17.0,Jumat,0.4,Perawatan Rambut,5,4,4,544,Champions
+171,Nabila Oktaviani,2026-08-10,2026-10-24,7,6,298000.0,49667.0,14.0,Selasa,0.17,Perawatan Rambut,4,5,4,454,Champions
+132,Nadia Permata,2026-07-02,2026-10-29,2,7,280000.0,40000.0,13.5,Kamis,0.14,Perawatan Rambut,5,5,4,554,Champions
+180,Fitri Fauziah,2026-07-27,2026-10-25,6,5,278000.0,55600.0,18.0,Jumat,0.2,Perawatan Rambut,4,4,4,444,Champions
+81,Rizka Utami,2026-08-15,2026-10-23,8,5,270000.0,54000.0,14.5,Jumat,0.2,Perawatan Rambut,4,4,4,444,Champions
+106,Rina Lestari,2026-07-09,2026-10-22,9,7,270000.0,38571.0,14.0,Kamis,0.14,Perawatan Rambut,4,5,4,454,Champions
+15,Maya Rahmawati,2026-06-27,2026-10-26,5,5,265000.0,53000.0,18.5,Sabtu,0.4,Perawatan Rambut,5,4,4,544,Champions
+31,Zahra Permata,2026-08-06,2026-10-28,3,5,259000.0,51800.0,18.5,Rabu,0.0,Perawatan Rambut,5,4,4,544,Champions
+187,Rahma Safitri,2026-06-20,2026-10-30,1,6,250000.0,41667.0,14.0,Kamis,0.5,Perawatan Rambut,5,5,3,553,Champions
+199,Laila Lestari,2026-07-18,2026-10-31,0,5,231000.0,46200.0,26.5,Sabtu,0.6,Perawatan Rambut,5,4,3,543,Champions
+133,Siti Wulandari,2026-08-31,2026-10-31,0,5,200000.0,40000.0,12.0,Kamis,0.4,Perawatan Rambut,5,4,3,543,Champions
+137,Tia Utami,2026-07-27,2026-10-25,6,5,197000.0,39400.0,23.0,Selasa,0.4,Perawatan Rambut,4,4,3,443,Champions
+122,Aisyah Kusuma,2026-06-19,2026-10-19,12,14,1865000.0,133214.0,8.0,Jumat,0.29,Perawatan Rambut,3,5,5,355,Loyal
+170,Nur Ananda,2026-06-30,2026-10-13,18,7,678000.0,96857.0,12.5,Selasa,0.29,Perawatan Rambut,3,5,5,355,Loyal
+135,Tia Safitri,2026-07-20,2026-10-16,15,5,655000.0,131000.0,16.5,Jumat,0.4,Perawatan Rambut,3,4,5,345,Loyal
+98,Indah Pratiwi,2026-08-30,2026-10-28,3,4,628000.0,157000.0,19.0,Jumat,0.25,PAKET,5,3,5,535,Loyal
+57,Nur Maharani,2026-06-23,2026-10-14,17,9,588000.0,65333.0,12.0,Kamis,0.11,Perawatan Rambut,3,5,5,355,Loyal
+56,Dewi Azzahra,2026-06-16,2026-10-17,14,6,580000.0,96667.0,21.0,Jumat,0.17,Perawatan Facial Brightening & Anti Aging,3,5,5,355,Loyal
+66,Dina Ananda,2026-06-22,2026-10-14,17,8,568000.0,71000.0,12.0,Kamis,0.12,Perawatan Rambut,3,5,5,355,Loyal
+167,Fitri Rahmawati,2026-06-21,2026-10-17,14,9,537000.0,59667.0,10.0,Rabu,0.33,Perawatan Rambut,3,5,5,355,Loyal
+143,Aisyah Handayani,2026-07-23,2026-10-18,13,8,490000.0,61250.0,10.0,Minggu,0.38,Perawatan Rambut,3,5,5,355,Loyal
+249,Ratna Maharani,2026-07-21,2026-10-15,16,6,462000.0,77000.0,12.0,Kamis,0.33,Perawatan Rambut,3,5,5,355,Loyal
+55,Maya Oktaviani,2026-08-23,2026-10-17,14,4,452000.0,113000.0,13.0,Sabtu,0.75,Perawatan Rambut,3,3,5,335,Loyal
+231,Mega Handayani,2026-08-14,2026-10-19,12,5,410000.0,82000.0,15.5,Jumat,0.0,Perawatan Rambut,3,4,5,345,Loyal
+235,Siti Rahmawati,2026-06-17,2026-10-16,15,7,408000.0,58286.0,18.5,Minggu,0.43,Perawatan Rambut,3,5,5,355,Loyal
+130,Dewi Utami,2026-06-25,2026-10-19,12,9,387000.0,43000.0,14.0,Kamis,0.22,Perawatan Rambut,3,5,4,354,Loyal
+74,Dina Ananda,2026-08-06,2026-10-19,12,3,380000.0,126667.0,37.0,Kamis,0.0,Perawatan Rambut,3,3,4,334,Loyal
+111,Aisyah Ananda,2026-09-01,2026-10-20,11,3,380000.0,126667.0,24.5,Selasa,0.0,Perawatan Rambut,3,3,4,334,Loyal
+114,Siti Utami,2026-06-18,2026-10-15,16,8,377000.0,47125.0,17.0,Kamis,0.25,Perawatan Rambut,3,5,4,354,Loyal
+204,Indah Azzahra,2026-08-12,2026-10-23,8,4,370000.0,92500.0,22.0,Jumat,0.0,Perawatan Rambut,4,3,4,434,Loyal
+21,Lestari Ananda,2026-07-05,2026-10-13,18,7,337000.0,48143.0,17.5,Selasa,0.43,Perawatan Rambut,3,5,4,354,Loyal
+3,Nadia Pratiwi,2026-07-16,2026-10-15,16,6,330000.0,55000.0,14.0,Minggu,0.5,Perawatan Rambut,3,5,4,354,Loyal
+52,Salsa Pratiwi,2026-06-29,2026-10-14,17,5,330000.0,66000.0,20.0,Rabu,0.4,Perawatan Rambut,3,4,4,344,Loyal
+78,Mega Permata,2026-09-19,2026-10-23,8,3,330000.0,110000.0,17.0,Jumat,0.67,Perawatan Badan,4,3,4,434,Loyal
+209,Rahma Pratiwi,2026-08-29,2026-10-22,9,3,330000.0,110000.0,27.0,Kamis,0.67,Perawatan Rambut,4,3,4,434,Loyal
+75,Indah Syahputri,2026-08-10,2026-10-21,10,4,303000.0,75750.0,26.0,Minggu,0.5,Perawatan Badan,4,3,4,434,Loyal
+20,Mega Syahputri,2026-07-17,2026-10-30,1,4,302000.0,75500.0,31.0,Jumat,0.0,Perawatan Rambut,5,3,4,534,Loyal
+210,Lestari Utami,2026-07-12,2026-10-30,1,4,295000.0,73750.0,29.0,Minggu,0.5,Perawatan Rambut,5,3,4,534,Loyal
+10,Zahra Azzahra,2026-07-16,2026-10-13,18,5,287000.0,57400.0,22.5,Kamis,0.2,Perawatan Rambut,3,4,4,344,Loyal
+227,Fitri Fauziah,2026-07-14,2026-10-19,12,5,272000.0,54400.0,21.5,Selasa,0.2,Perawatan Badan,3,4,4,344,Loyal
+16,Amelia Handayani,2026-07-11,2026-10-20,11,6,265000.0,44167.0,18.0,Jumat,0.33,Perawatan Rambut,3,5,4,354,Loyal
+117,Amelia Rahmawati,2026-09-12,2026-10-18,13,3,265000.0,88333.0,18.0,Minggu,1.0,Perawatan Rambut,3,3,4,334,Loyal
+38,Rahma Kusuma,2026-08-09,2026-10-20,11,3,263000.0,87667.0,36.0,Minggu,0.33,Perawatan Rambut,3,3,4,334,Loyal
+121,Rahma Safitri,2026-06-21,2026-10-13,18,5,258000.0,51600.0,22.0,Minggu,0.4,Perawatan Rambut,3,4,3,343,Loyal
+33,Dewi Syahputri,2026-08-16,2026-10-22,9,3,255000.0,85000.0,33.5,Kamis,0.67,Perawatan Rambut,4,3,3,433,Loyal
+69,Zahra Permata,2026-09-06,2026-10-24,7,4,253000.0,63250.0,17.0,Minggu,0.75,Perawatan Badan,4,3,3,433,Loyal
+94,Sari Ananda,2026-09-26,2026-10-30,1,4,253000.0,63250.0,10.0,Selasa,0.25,Perawatan Rambut,5,3,3,533,Loyal
+141,Nadia Oktaviani,2026-07-27,2026-10-17,14,4,250000.0,62500.0,11.0,Sabtu,0.5,Perawatan Badan,3,3,3,333,Loyal
+211,Indah Pratiwi,2026-08-27,2026-10-17,14,5,250000.0,50000.0,10.0,Sabtu,0.6,Perawatan Rambut,3,4,3,343,Loyal
+194,Yulia Handayani,2026-09-14,2026-10-24,7,3,243000.0,81000.0,20.0,Rabu,0.33,Perawatan Rambut,4,3,3,433,Loyal
+221,Indah Permata,2026-08-17,2026-10-26,5,4,240000.0,60000.0,23.0,Senin,0.0,Perawatan Facial Brightening & Anti Aging,5,3,3,533,Loyal
+50,Nabila Wulandari,2026-08-02,2026-10-31,0,3,238000.0,79333.0,45.0,Jumat,0.67,Perawatan Badan,5,3,3,533,Loyal
+79,Aisyah Rahmawati,2026-09-10,2026-10-25,6,4,235000.0,58750.0,16.0,Kamis,0.5,Perawatan Rambut,4,3,3,433,Loyal
+208,Nabila Safitri,2026-08-09,2026-10-19,12,4,225000.0,56250.0,11.0,Senin,0.25,Perawatan Badan,3,3,3,333,Loyal
+248,Amelia Fauziah,2026-06-30,2026-10-19,12,4,223000.0,55750.0,37.0,Kamis,0.25,Perawatan Rambut,3,3,3,333,Loyal
+155,Yulia Utami,2026-06-28,2026-10-16,15,7,208000.0,29714.0,19.0,Jumat,0.29,Perawatan Rambut,3,5,3,353,Loyal
+164,Zahra Wulandari,2026-07-20,2026-10-13,18,3,205000.0,68333.0,42.5,Rabu,0.0,Perawatan Rambut,3,3,3,333,Loyal
+35,Dina Utami,2026-08-23,2026-10-31,0,3,200000.0,66667.0,34.5,Sabtu,1.0,Perawatan Rambut,5,3,3,533,Loyal
+163,Dina Handayani,2026-07-26,2026-10-14,17,4,200000.0,50000.0,24.0,Minggu,0.5,Perawatan Rambut,3,3,3,333,Loyal
+205,Nabila Azzahra,2026-08-10,2026-10-13,18,3,195000.0,65000.0,32.0,Sabtu,0.33,Perawatan Rambut,3,3,3,333,Loyal
+186,Annisa Safitri,2026-07-31,2026-10-18,13,4,186000.0,46500.0,27.0,Kamis,0.25,Perawatan Rambut,3,3,3,333,Loyal
+43,Nabila Handayani,2026-07-23,2026-10-27,4,4,177000.0,44250.0,35.0,Kamis,0.25,Perawatan Rambut,5,3,3,533,Loyal
+206,Lestari Safitri,2026-07-14,2026-10-17,14,5,167000.0,33400.0,23.0,Sabtu,0.6,Perawatan Rambut,3,4,3,343,Loyal
+148,Tia Oktaviani,2026-09-19,2026-10-13,18,3,160000.0,53333.0,12.0,Sabtu,0.67,Perawatan Rambut,3,3,2,332,Loyal
+156,Amelia Oktaviani,2026-09-16,2026-10-24,7,3,158000.0,52667.0,19.0,Rabu,0.33,Perawatan Rambut,4,3,2,432,Loyal
+126,Salsa Maharani,2026-08-12,2026-10-23,8,3,155000.0,51667.0,36.0,Rabu,0.0,Perawatan Rambut,4,3,2,432,Loyal
+150,Nadia Ananda,2026-08-09,2026-10-25,6,4,155000.0,38750.0,16.0,Jumat,0.5,Perawatan Rambut,4,3,2,432,Loyal
+112,Khadijah Pratiwi,2026-07-08,2026-10-26,5,4,145000.0,36250.0,17.0,Jumat,0.25,Perawatan Rambut,5,3,2,532,Loyal
+213,Amelia Maharani,2026-08-10,2026-10-21,10,4,145000.0,36250.0,23.0,Rabu,0.25,Perawatan Rambut,4,3,2,432,Loyal
+238,Hana Permata,2026-08-01,2026-10-28,3,4,145000.0,36250.0,16.0,Senin,0.25,Perawatan Rambut,5,3,2,532,Loyal
+73,Ratna Pratiwi,2026-08-15,2026-10-26,5,3,143000.0,47667.0,36.0,Minggu,0.67,Perawatan Rambut,5,3,2,532,Loyal
+142,Laila Wulandari,2026-07-23,2026-10-14,17,4,143000.0,35750.0,17.0,Jumat,0.0,Perawatan Rambut,3,3,2,332,Loyal
+203,Wulan Pratiwi,2026-09-09,2026-10-31,0,3,143000.0,47667.0,26.0,Rabu,0.33,Perawatan Badan,5,3,2,532,Loyal
+40,Siti Wulandari,2026-10-10,2026-10-24,7,3,115000.0,38333.0,7.0,Sabtu,0.67,Perawatan Rambut,4,3,2,432,Loyal
+92,Tia Rahmawati,2026-09-13,2026-10-23,8,4,113000.0,28250.0,12.0,Jumat,0.25,Perawatan Rambut,4,3,2,432,Loyal
+138,Annisa Pratiwi,2026-08-22,2026-10-25,6,3,105000.0,35000.0,32.0,Minggu,0.67,Perawatan Rambut,4,3,2,432,Loyal
+19,Yulia Rahmawati,2026-09-24,2026-10-17,14,3,100000.0,33333.0,11.5,Kamis,0.33,Perawatan Rambut,3,3,2,332,Loyal
+59,Lestari Handayani,2026-09-02,2026-10-31,0,3,100000.0,33333.0,29.5,Kamis,0.33,Perawatan Rambut,5,3,2,532,Loyal
+166,Ratna Syahputri,2026-09-01,2026-10-24,7,3,97000.0,32333.0,26.5,Rabu,0.33,Perawatan Rambut,4,3,2,432,Loyal
+41,Rizka Utami,2026-08-08,2026-10-18,13,3,90000.0,30000.0,35.5,Sabtu,1.0,Perawatan Rambut,3,3,2,332,Loyal
+22,Lestari Kusuma,2026-07-30,2026-10-24,7,4,86000.0,21500.0,34.0,Sabtu,0.75,Perawatan Rambut,4,3,1,431,Loyal
+245,Tia Azzahra,2026-08-06,2026-10-21,10,3,80000.0,26667.0,38.0,Kamis,0.0,Perawatan Rambut,4,3,1,431,Loyal
+39,Yulia Wulandari,2026-07-15,2026-10-14,17,4,77000.0,19250.0,29.0,Rabu,0.5,Perawatan Rambut,3,3,1,331,Loyal
+48,Intan Syahputri,2026-07-19,2026-10-31,0,3,54000.0,18000.0,52.0,Minggu,0.67,Perawatan Rambut,5,3,1,531,Loyal
+67,Lestari Ananda,2026-08-22,2026-10-23,8,2,400000.0,200000.0,62.0,Jumat,0.5,Perawatan Rambut,4,2,5,425,Potensial
+13,Hana Oktaviani,2026-10-08,2026-10-26,5,2,270000.0,135000.0,18.0,Kamis,0.0,PAKET,5,2,4,524,Potensial
+6,Maya Syahputri,2026-08-25,2026-10-28,3,2,230000.0,115000.0,64.0,Rabu,0.0,PAKET,5,2,3,523,Potensial
+226,Eka Oktaviani,2026-10-17,2026-10-30,1,2,215000.0,107500.0,13.0,Jumat,0.5,PAKET,5,2,3,523,Potensial
+241,Maya Rahmawati,2026-09-11,2026-10-31,0,2,210000.0,105000.0,50.0,Jumat,0.5,Perawatan Facial Brightening & Anti Aging,5,2,3,523,Potensial
+118,Hana Pratiwi,2026-10-17,2026-10-17,14,1,190000.0,190000.0,,Sabtu,1.0,PAKET,3,1,3,313,Potensial
+165,Nur Lestari,2026-09-22,2026-10-17,14,2,190000.0,95000.0,25.0,Sabtu,0.5,Perawatan Facial Brightening & Anti Aging,3,2,3,323,Potensial
+113,Tia Azzahra,2026-09-05,2026-10-25,6,2,165000.0,82500.0,50.0,Minggu,1.0,Perawatan Badan,4,2,3,423,Potensial
+154,Rina Ananda,2026-08-23,2026-10-31,0,2,160000.0,80000.0,69.0,Minggu,1.0,Perawatan Badan,5,2,2,522,Potensial
+11,Eka Oktaviani,2026-10-13,2026-10-29,2,2,158000.0,79000.0,16.0,Kamis,0.0,PAKET,5,2,2,522,Potensial
+161,Yulia Utami,2026-10-04,2026-10-25,6,2,158000.0,79000.0,21.0,Minggu,1.0,Perawatan Facial Brightening & Anti Aging,4,2,2,422,Potensial
+14,Khadijah Ananda,2026-09-24,2026-10-28,3,2,155000.0,77500.0,34.0,Kamis,0.0,Perawatan Badan,5,2,2,522,Potensial
+207,Aisyah Kusuma,2026-09-15,2026-10-25,6,2,150000.0,75000.0,40.0,Minggu,0.5,Perawatan Badan,4,2,2,422,Potensial
+34,Ratna Maharani,2026-09-25,2026-10-24,7,2,110000.0,55000.0,29.0,Jumat,0.5,Perawatan Rambut,4,2,2,422,Potensial
+145,Siti Rahmawati,2026-07-19,2026-10-28,3,2,100000.0,50000.0,101.0,Minggu,0.5,Perawatan Rambut,5,2,2,522,Potensial
+160,Amelia Kusuma,2026-10-04,2026-10-18,13,2,93000.0,46500.0,14.0,Minggu,1.0,Perawatan Badan,3,2,2,322,Potensial
+223,Fitri Handayani,2026-10-04,2026-10-22,9,2,90000.0,45000.0,18.0,Kamis,0.5,Perawatan Rambut,4,2,2,422,Potensial
+244,Zahra Utami,2026-09-17,2026-10-31,0,2,90000.0,45000.0,44.0,Kamis,0.5,Perawatan Rambut,5,2,2,522,Potensial
+25,Tia Kusuma,2026-09-17,2026-10-16,15,2,85000.0,42500.0,29.0,Jumat,0.0,Perawatan Rambut,3,2,1,321,Potensial
+217,Khadijah Permata,2026-09-04,2026-10-25,6,2,77000.0,38500.0,51.0,Jumat,0.5,Perawatan Rambut,4,2,1,421,Potensial
+65,Rina Fauziah,2026-09-04,2026-10-22,9,2,75000.0,37500.0,48.0,Jumat,0.0,Perawatan Rambut,4,2,1,421,Potensial
+36,Annisa Rahmawati,2026-08-15,2026-10-18,13,2,62000.0,31000.0,64.0,Minggu,1.0,Perawatan Rambut,3,2,1,321,Potensial
+105,Salsa Kusuma,2026-09-14,2026-10-13,18,2,60000.0,30000.0,29.0,Selasa,0.0,Perawatan Rambut,3,2,1,321,Potensial
+128,Zahra Lestari,2026-09-26,2026-10-23,8,2,60000.0,30000.0,27.0,Jumat,0.5,Perawatan Rambut,4,2,1,421,Potensial
+54,Aisyah Utami,2026-09-22,2026-10-25,6,2,52000.0,26000.0,33.0,Minggu,0.5,Perawatan Rambut,4,2,1,421,Potensial
+77,Laila Permata,2026-09-27,2026-10-29,2,2,40000.0,20000.0,32.0,Kamis,0.5,Perawatan Rambut,5,2,1,521,Potensial
+218,Khadijah Permata,2026-07-02,2026-10-14,17,2,40000.0,20000.0,104.0,Kamis,0.0,Perawatan Rambut,3,2,1,321,Potensial
+104,Putri Syahputri,2026-10-14,2026-10-14,17,1,25000.0,25000.0,,Rabu,0.0,Perawatan Rambut,3,1,1,311,Potensial
+168,Ratna Pratiwi,2026-10-27,2026-10-27,4,1,25000.0,25000.0,,Selasa,0.0,Perawatan Rambut,5,1,1,511,Potensial
+184,Wulan Azzahra,2026-10-25,2026-10-25,6,1,25000.0,25000.0,,Minggu,1.0,Perawatan Rambut,4,1,1,411,Potensial
+219,Lestari Pratiwi,2026-09-15,2026-10-16,15,2,22000.0,11000.0,31.0,Jumat,0.0,Perawatan Rambut,3,2,1,321,Potensial
+131,Rizka Maharani,2026-06-19,2026-09-28,33,11,916000.0,83273.0,5.5,Rabu,0.18,Perawatan Rambut,2,5,5,255,At Risk
+97,Dina Maharani,2026-06-17,2026-09-24,37,7,703000.0,100429.0,6.5,Rabu,0.29,Perawatan Rambut,1,5,5,155,At Risk
+70,Zahra Wulandari,2026-06-17,2026-09-12,49,6,672000.0,112000.0,22.0,Rabu,0.5,Perawatan Rambut,1,5,5,155,At Risk
+250,Amelia Rahmawati,2026-07-31,2026-10-10,21,6,650000.0,108333.0,14.0,Selasa,0.33,Perawatan Rambut,2,5,5,255,At Risk
+64,Nabila Syahputri,2026-06-26,2026-09-13,48,7,528000.0,75429.0,13.5,Sabtu,0.57,Perawatan Rambut,1,5,5,155,At Risk
+29,Eka Kusuma,2026-06-17,2026-08-30,62,6,512000.0,85333.0,12.0,Kamis,0.33,Perawatan Rambut,1,5,5,155,At Risk
+175,Aisyah Safitri,2026-06-19,2026-09-17,44,8,447000.0,55875.0,15.0,Jumat,0.38,Perawatan Rambut,1,5,5,155,At Risk
+82,Yulia Oktaviani,2026-06-17,2026-08-11,81,3,400000.0,133333.0,27.5,Minggu,0.33,Perawatan Rambut,1,3,5,135,At Risk
+247,Hana Ananda,2026-07-03,2026-09-30,31,7,398000.0,56857.0,12.5,Jumat,0.29,Perawatan Rambut,2,5,5,255,At Risk
+172,Ratna Lestari,2026-06-29,2026-09-14,47,5,390000.0,78000.0,21.0,Sabtu,0.4,Perawatan Rambut,1,4,5,145,At Risk
+87,Salsa Ananda,2026-06-17,2026-09-23,38,4,355000.0,88750.0,38.0,Rabu,0.5,Perawatan Rambut,1,3,4,134,At Risk
+83,Nadia Syahputri,2026-07-03,2026-09-17,44,4,350000.0,87500.0,31.0,Jumat,0.25,Perawatan Rambut,1,3,4,134,At Risk
+49,Nadia Permata,2026-08-29,2026-10-11,20,5,344000.0,68800.0,10.5,Minggu,0.8,Perawatan Rambut,2,4,4,244,At Risk
+60,Dina Utami,2026-07-10,2026-10-04,27,5,308000.0,61600.0,20.0,Jumat,0.4,Perawatan Rambut,2,4,4,244,At Risk
+179,Rizka Safitri,2026-08-25,2026-10-11,20,3,300000.0,100000.0,23.5,Kamis,0.33,Perawatan Rambut,2,3,4,234,At Risk
+240,Nur Handayani,2026-06-20,2026-09-23,38,5,292000.0,58400.0,17.0,Rabu,0.2,Perawatan Rambut,1,4,4,144,At Risk
+102,Eka Ananda,2026-07-28,2026-09-13,48,3,285000.0,95000.0,23.5,Minggu,0.33,Perawatan Badan,1,3,4,134,At Risk
+173,Salsa Maharani,2026-07-12,2026-10-12,19,4,283000.0,70750.0,33.0,Jumat,0.5,Perawatan Rambut,2,3,4,234,At Risk
+93,Mega Permata,2026-08-25,2026-10-04,27,4,280000.0,70000.0,13.0,Minggu,0.5,Perawatan Rambut,2,3,4,234,At Risk
+88,Nadia Oktaviani,2026-08-20,2026-10-11,20,3,258000.0,86000.0,26.0,Minggu,0.67,Perawatan Rambut,2,3,3,233,At Risk
+27,Eka Pratiwi,2026-06-23,2026-09-22,39,7,232000.0,33143.0,11.5,Rabu,0.14,Perawatan Rambut,1,5,3,153,At Risk
+185,Siti Wulandari,2026-08-22,2026-10-11,20,3,225000.0,75000.0,25.0,Kamis,0.67,Perawatan Rambut,2,3,3,233,At Risk
+251,Tia Wulandari,2026-08-20,2026-10-04,27,4,225000.0,56250.0,15.0,Kamis,0.25,Perawatan Rambut,2,3,3,233,At Risk
+2,Rina Kusuma,2026-06-28,2026-09-23,38,3,210000.0,70000.0,43.5,Jumat,0.33,Perawatan Rambut,1,3,3,133,At Risk
+157,Fitri Safitri,2026-08-10,2026-10-11,20,4,210000.0,52500.0,24.0,Senin,0.25,Perawatan Badan,2,3,3,233,At Risk
+152,Annisa Ananda,2026-07-24,2026-09-29,32,4,202000.0,50500.0,11.0,Selasa,0.25,Perawatan Rambut,2,3,3,233,At Risk
+47,Rizka Ananda,2026-07-21,2026-10-05,26,5,197000.0,39400.0,18.5,Kamis,0.2,Perawatan Rambut,2,4,3,243,At Risk
+119,Putri Fauziah,2026-06-16,2026-10-02,29,5,177000.0,35400.0,25.0,Jumat,0.2,Perawatan Rambut,2,4,3,243,At Risk
+140,Indah Safitri,2026-07-03,2026-09-30,31,4,170000.0,42500.0,23.0,Jumat,0.5,Perawatan Rambut,2,3,3,233,At Risk
+44,Wulan Pratiwi,2026-07-16,2026-10-08,23,5,168000.0,33600.0,18.5,Kamis,0.4,Perawatan Rambut,2,4,3,243,At Risk
+24,Putri Kusuma,2026-07-26,2026-09-12,49,4,152000.0,38000.0,16.0,Minggu,0.75,Perawatan Badan,1,3,2,132,At Risk
+225,Hana Kusuma,2026-08-31,2026-10-04,27,3,112000.0,37333.0,17.0,Kamis,0.33,Perawatan Rambut,2,3,2,232,At Risk
+58,Nadia Syahputri,2026-08-09,2026-08-31,61,3,110000.0,36667.0,11.0,Minggu,0.67,Perawatan Rambut,1,3,2,132,At Risk
+192,Fitri Kusuma,2026-07-07,2026-09-30,31,4,104000.0,26000.0,27.0,Minggu,0.25,Perawatan Rambut,2,3,2,232,At Risk
+182,Intan Permata,2026-07-10,2026-08-20,72,3,103000.0,34333.0,20.5,Jumat,0.0,Perawatan Rambut,1,3,2,132,At Risk
+99,Putri Ananda,2026-06-25,2026-10-03,28,3,102000.0,34000.0,50.0,Kamis,0.67,Perawatan Rambut,2,3,2,232,At Risk
+7,Amelia Utami,2026-08-05,2026-10-10,21,4,92000.0,23000.0,21.0,Rabu,0.25,Perawatan Rambut,2,3,2,232,At Risk
+129,Salsa Utami,2026-07-29,2026-10-05,26,4,74000.0,18500.0,24.0,Jumat,0.25,Perawatan Rambut,2,3,1,231,At Risk
+202,Ratna Kusuma,2026-08-06,2026-10-10,21,3,67000.0,22333.0,32.5,Jumat,0.33,Perawatan Rambut,2,3,1,231,At Risk
+115,Indah Lestari,2026-07-17,2026-08-25,67,3,47000.0,15667.0,19.5,Jumat,0.0,Perawatan Rambut,1,3,1,131,At Risk
+200,Aisyah Handayani,2026-07-07,2026-07-23,100,2,357000.0,178500.0,16.0,Kamis,0.0,Perawatan Rambut,1,2,4,124,Tidak Aktif
+125,Tia Azzahra,2026-06-30,2026-07-24,99,2,300000.0,150000.0,24.0,Jumat,0.0,PAKET,1,2,4,124,Tidak Aktif
+195,Nadia Oktaviani,2026-08-16,2026-10-08,23,2,275000.0,137500.0,53.0,Kamis,0.5,PAKET,2,2,4,224,Tidak Aktif
+86,Putri Maharani,2026-07-24,2026-08-28,64,2,250000.0,125000.0,35.0,Jumat,0.0,Perawatan Rambut,1,2,3,123,Tidak Aktif
+233,Sari Safitri,2026-08-01,2026-08-24,68,2,225000.0,112500.0,23.0,Sabtu,0.5,PAKET,1,2,3,123,Tidak Aktif
+17,Rina Permata,2026-06-27,2026-08-14,78,2,210000.0,105000.0,48.0,Jumat,0.5,Perawatan Facial Brightening & Anti Aging,1,2,3,123,Tidak Aktif
+224,Lestari Rahmawati,2026-08-14,2026-10-12,19,2,210000.0,105000.0,59.0,Jumat,0.0,Perawatan Facial Brightening & Anti Aging,2,2,3,223,Tidak Aktif
+198,Rina Azzahra,2026-08-16,2026-10-11,20,2,205000.0,102500.0,56.0,Minggu,1.0,Perawatan Badan,2,2,3,223,Tidak Aktif
+212,Laila Handayani,2026-08-19,2026-09-12,49,2,190000.0,95000.0,24.0,Rabu,0.5,Perawatan Badan,1,2,3,123,Tidak Aktif
+90,Indah Wulandari,2026-09-28,2026-09-28,33,1,185000.0,185000.0,,Senin,0.0,PAKET,2,1,3,213,Tidak Aktif
+232,Annisa Syahputri,2026-08-31,2026-10-12,19,2,185000.0,92500.0,42.0,Senin,0.0,Perawatan Rambut,2,2,3,223,Tidak Aktif
+63,Rizka Lestari,2026-07-16,2026-09-12,49,2,175000.0,87500.0,58.0,Kamis,0.5,Perawatan Rambut,1,2,3,123,Tidak Aktif
+61,Wulan Ananda,2026-08-01,2026-08-01,91,1,160000.0,160000.0,,Sabtu,1.0,Perawatan Badan,1,1,2,112,Tidak Aktif
+103,Siti Fauziah,2026-07-20,2026-08-26,66,2,157000.0,78500.0,37.0,Rabu,0.0,Perawatan Rambut,1,2,2,122,Tidak Aktif
+9,Indah Utami,2026-08-02,2026-10-11,20,2,155000.0,77500.0,70.0,Minggu,1.0,Perawatan Rambut,2,2,2,222,Tidak Aktif
+162,Maya Fauziah,2026-08-29,2026-09-09,52,2,155000.0,77500.0,11.0,Rabu,0.5,Perawatan Rambut,1,2,2,122,Tidak Aktif
+169,Tia Azzahra,2026-07-09,2026-10-04,27,2,150000.0,75000.0,87.0,Kamis,0.5,Perawatan Rambut,2,2,2,222,Tidak Aktif
+222,Rina Wulandari,2026-09-24,2026-10-07,24,2,150000.0,75000.0,13.0,Kamis,0.0,Perawatan Badan,2,2,2,222,Tidak Aktif
+153,Sari Syahputri,2026-08-27,2026-08-27,65,1,130000.0,130000.0,,Kamis,0.0,Perawatan Rambut,1,1,2,112,Tidak Aktif
+76,Intan Wulandari,2026-10-09,2026-10-09,22,1,125000.0,125000.0,,Jumat,0.0,Perawatan Facial Brightening & Anti Aging,2,1,2,212,Tidak Aktif
+197,Putri Azzahra,2026-08-27,2026-08-27,65,1,125000.0,125000.0,,Kamis,0.0,Perawatan Facial Acne,1,1,2,112,Tidak Aktif
+174,Lestari Syahputri,2026-08-16,2026-10-01,30,2,120000.0,60000.0,46.0,Kamis,0.5,Perawatan Facial Brightening & Anti Aging,2,2,2,222,Tidak Aktif
+37,Nabila Maharani,2026-09-06,2026-10-05,26,2,115000.0,57500.0,29.0,Minggu,0.5,Perawatan Facial Brightening & Anti Aging,2,2,2,222,Tidak Aktif
+196,Nadia Oktaviani,2026-07-11,2026-08-02,90,2,110000.0,55000.0,22.0,Minggu,1.0,Perawatan Rambut,1,2,2,122,Tidak Aktif
+144,Intan Syahputri,2026-10-11,2026-10-11,20,1,105000.0,105000.0,,Minggu,1.0,Perawatan Facial Brightening & Anti Aging,2,1,2,212,Tidak Aktif
+178,Rizka Pratiwi,2026-10-11,2026-10-11,20,1,105000.0,105000.0,,Minggu,1.0,Perawatan Badan,2,1,2,212,Tidak Aktif
+246,Rahma Kusuma,2026-08-22,2026-09-29,32,2,105000.0,52500.0,38.0,Sabtu,0.5,Perawatan Badan,2,2,2,222,Tidak Aktif
+62,Dewi Ananda,2026-07-02,2026-07-31,92,2,100000.0,50000.0,29.0,Jumat,0.0,Perawatan Facial Brightening & Anti Aging,1,2,2,122,Tidak Aktif
+230,Putri Utami,2026-10-12,2026-10-12,19,1,90000.0,90000.0,,Senin,0.0,Perawatan Badan,2,1,2,212,Tidak Aktif
+193,Nadia Ananda,2026-07-12,2026-10-11,20,2,87000.0,43500.0,91.0,Minggu,1.0,Perawatan Badan,2,2,1,221,Tidak Aktif
+134,Lestari Safitri,2026-08-12,2026-09-14,47,2,80000.0,40000.0,33.0,Rabu,0.0,Perawatan Rambut,1,2,1,121,Tidak Aktif
+181,Nabila Safitri,2026-10-10,2026-10-10,21,1,80000.0,80000.0,,Sabtu,1.0,Perawatan Badan,2,1,1,211,Tidak Aktif
+190,Mega Wulandari,2026-08-02,2026-09-07,54,2,80000.0,40000.0,36.0,Minggu,0.5,Perawatan Rambut,1,2,1,121,Tidak Aktif
+237,Rizka Syahputri,2026-08-12,2026-08-12,80,1,75000.0,75000.0,,Rabu,0.0,Perawatan Facial Brightening & Anti Aging,1,1,1,111,Tidak Aktif
+45,Indah Oktaviani,2026-07-04,2026-08-09,83,2,68000.0,34000.0,36.0,Minggu,1.0,Perawatan Rambut,1,2,1,121,Tidak Aktif
+107,Eka Azzahra,2026-10-05,2026-10-05,26,1,65000.0,65000.0,,Senin,0.0,Perawatan Rambut,2,1,1,211,Tidak Aktif
+183,Wulan Pratiwi,2026-10-05,2026-10-05,26,1,65000.0,65000.0,,Senin,0.0,Perawatan Rambut,2,1,1,211,Tidak Aktif
+30,Siti Pratiwi,2026-09-01,2026-09-01,60,1,60000.0,60000.0,,Selasa,0.0,Perawatan Rambut,1,1,1,111,Tidak Aktif
+234,Putri Permata,2026-09-05,2026-09-05,56,1,60000.0,60000.0,,Sabtu,1.0,Perawatan Badan,1,1,1,111,Tidak Aktif
+4,Ratna Azzahra,2026-08-12,2026-09-17,44,2,50000.0,25000.0,36.0,Kamis,0.0,Perawatan Badan,1,2,1,121,Tidak Aktif
+26,Indah Wulandari,2026-10-04,2026-10-04,27,1,45000.0,45000.0,,Minggu,1.0,Perawatan Facial Acne,2,1,1,211,Tidak Aktif
+216,Eka Lestari,2026-08-03,2026-09-16,45,2,45000.0,22500.0,44.0,Rabu,0.0,Perawatan Rambut,1,2,1,121,Tidak Aktif
+108,Wulan Safitri,2026-09-23,2026-10-04,27,2,43000.0,21500.0,11.0,Minggu,0.5,Perawatan Rambut,2,2,1,221,Tidak Aktif
+215,Hana Utami,2026-09-01,2026-09-01,60,1,40000.0,40000.0,,Selasa,0.0,Perawatan Badan,1,1,1,111,Tidak Aktif
+188,Putri Ananda,2026-08-07,2026-08-07,85,1,35000.0,35000.0,,Jumat,0.0,Perawatan Rambut,1,1,1,111,Tidak Aktif
+8,Zahra Wulandari,2026-08-29,2026-09-19,42,2,33000.0,16500.0,21.0,Sabtu,1.0,Perawatan Rambut,1,2,1,121,Tidak Aktif
+189,Salsa Oktaviani,2026-07-16,2026-07-16,107,1,28000.0,28000.0,,Kamis,0.0,Perawatan Rambut,1,1,1,111,Tidak Aktif
+28,Ratna Handayani,2026-08-02,2026-08-02,90,1,25000.0,25000.0,,Minggu,1.0,Perawatan Rambut,1,1,1,111,Tidak Aktif
+109,Yulia Syahputri,2026-09-22,2026-09-22,39,1,25000.0,25000.0,,Selasa,0.0,Perawatan Rambut,1,1,1,111,Tidak Aktif
+177,Laila Oktaviani,2026-08-30,2026-08-30,62,1,25000.0,25000.0,,Minggu,1.0,Perawatan Rambut,1,1,1,111,Tidak Aktif
+46,Nabila Utami,2026-10-04,2026-10-04,27,1,20000.0,20000.0,,Minggu,1.0,Perawatan Rambut,2,1,1,211,Tidak Aktif
+151,Sari Fauziah,2026-10-03,2026-10-03,28,1,20000.0,20000.0,,Sabtu,1.0,Perawatan Rambut,2,1,1,211,Tidak Aktif
+229,Nadia Kusuma,2026-09-25,2026-09-25,36,1,20000.0,20000.0,,Jumat,0.0,Perawatan Rambut,1,1,1,111,Tidak Aktif
+176,Ratna Pratiwi,2026-10-01,2026-10-01,30,1,15000.0,15000.0,,Kamis,0.0,Perawatan Rambut,2,1,1,211,Tidak Aktif
+68,Dina Syahputri,2026-09-30,2026-09-30,31,1,8000.0,8000.0,,Rabu,0.0,Perawatan Rambut,2,1,1,211,Tidak Aktif
+84,Salsa Kusuma,2026-08-13,2026-08-13,79,1,8000.0,8000.0,,Kamis,0.0,Perawatan Rambut,1,1,1,111,Tidak Aktif
+239,Wulan Rahmawati,2026-09-11,2026-09-11,50,1,7000.0,7000.0,,Jumat,0.0,Perawatan Rambut,1,1,1,111,Tidak Aktif
+243,Rina Fauziah,2026-09-06,2026-09-06,55,1,7000.0,7000.0,,Minggu,1.0,Perawatan Rambut,1,1,1,111,Tidak Aktif

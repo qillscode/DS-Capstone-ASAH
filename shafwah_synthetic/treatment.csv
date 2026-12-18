@@ -1,0 +1,57 @@
+id,active,price_type,prices,title,category_id,staff_commission_type,staff_commission_value
+1,True,Fixed,[20000.0],Gunting rambut,1,PERCENTAGE,10.0
+2,True,Fixed,[25000.0],Gunting Blow Dry,1,PERCENTAGE,10.0
+3,True,Fixed,[35000.0],Gunting Cuci Blow Dry,1,PERCENTAGE,10.0
+4,True,Fixed,[15000.0],Poni,1,PERCENTAGE,10.0
+5,True,Fixed,[25000.0],Cuci Blow Dry,1,PERCENTAGE,10.0
+6,True,Range,"[50000.0, 75000.0]",Curly / Blow Tarik,1,PERCENTAGE,10.0
+7,True,Option,"[40000.0, 55000.0, 75000.0]",Catok + Vitamin ,1,PERCENTAGE,10.0
+8,True,Option,"[40000.0, 50000.0]",Creambath Anak (2-7 tahun),1,PERCENTAGE,10.0
+9,True,Option,"[60000.0, 65000.0, 70000.0]",Creambath A Plus Pijat Bahu Dada,1,PERCENTAGE,10.0
+10,True,Option,"[50000.0, 55000.0]",Creambath B,1,PERCENTAGE,10.0
+11,True,Option,"[70000.0, 75000.0, 80000.0]","Hair Spa A, Plus Pijat Bahu Dada",1,PERCENTAGE,10.0
+12,True,Option,"[65000.0, 75000.0]",Hair Spa B,1,PERCENTAGE,10.0
+13,True,Option,"[60000.0, 65000.0, 75000.0]",Hair Mask Natural Non Pijat,1,PERCENTAGE,10.0
+14,True,Option,"[100000.0, 110000.0, 125000.0]",Hair Mask Keratin/Matrix Non Pijat ,1,PERCENTAGE,10.0
+15,True,Range,"[90000.0, 300000.0]",Cat Rambut,1,PERCENTAGE,10.0
+16,True,Range,"[150000.0, 350000.0]",Bleaching Rambut,1,PERCENTAGE,10.0
+17,True,Range,"[250000.0, 500000.0]","Smoothing (Offer Tebal, Panjang + 100)",1,PERCENTAGE,10.0
+18,True,Range,"[150000.0, 200000.0]",Therapy Oxygen Rambut,1,PERCENTAGE,10.0
+19,True,Fixed,[15000.0],Pijat Tangan,2,PERCENTAGE,10.0
+20,True,Fixed,[40000.0],Ratus V,2,PERCENTAGE,10.0
+21,True,Fixed,[30000.0],Kerik Badan ,2,PERCENTAGE,10.0
+22,True,Fixed,[85000.0],Lulur (Body Scrub),2,PERCENTAGE,15.0
+23,True,Fixed,[80000.0],Masker Badan,2,PERCENTAGE,15.0
+24,True,Fixed,[85000.0],Full Body Massage,2,PERCENTAGE,15.0
+25,True,Fixed,[100000.0],Bleaching Badan,2,PERCENTAGE,15.0
+26,True,Fixed,[80000.0],Pedicure + Spa Kaki + Vitamin Kuku,2,PERCENTAGE,10.0
+27,True,Fixed,[60000.0],Manicure + Massage Jari + Vitamin Kuku,2,PERCENTAGE,10.0
+28,True,Fixed,[130000.0],Paket Manicure + Pedicure + Vit ,2,PERCENTAGE,10.0
+29,True,Fixed,[35000.0],Body Steam/Sauna (+ Rempah 10k),2,PERCENTAGE,10.0
+30,True,Fixed,[200000.0],"Makeup Simple/Wisuda, Mulai dari",2,PERCENTAGE,0.0
+31,True,Fixed,[80000.0],"Menyewakan Baju Kartinian, Mulai Dari",2,PERCENTAGE,0.0
+32,True,Fixed,[45000.0],Only Mask Acne,3,PERCENTAGE,5.0
+33,True,Fixed,[95000.0],"Facial Acne, Tea Tree Oil",3,PERCENTAGE,5.0
+34,True,Fixed,[125000.0],Facial Oxy Acne,3,PERCENTAGE,5.0
+35,True,Fixed,[150000.0],Facial Laser IPL Acne ,3,PERCENTAGE,5.0
+36,True,Fixed,[50000.0],Totok Aura Wajah,4,PERCENTAGE,10.0
+37,True,Fixed,[65000.0],Paket Masker + Totok Aura Wajah,4,PERCENTAGE,10.0
+38,True,Fixed,[95000.0],Facial Whitening,4,PERCENTAGE,5.0
+39,True,Fixed,[125000.0],Facial Detox Glow,4,PERCENTAGE,5.0
+40,True,Fixed,[125000.0],Facial Oxy Glow,4,PERCENTAGE,5.0
+41,True,Fixed,[125000.0],Facial Microdermabrasi,4,PERCENTAGE,5.0
+42,True,Fixed,[150000.0],Facial IPL Rejuve ,4,PERCENTAGE,5.0
+43,True,Fixed,[150000.0],Facial RF/Lifting,4,PERCENTAGE,5.0
+44,True,Fixed,[185000.0],Facial Dermapen + Soft Peel,4,PERCENTAGE,5.0
+45,True,Fixed,[240000.0],Facial CC Glow,4,PERCENTAGE,5.0
+46,True,Fixed,[7000.0],Cuci,1,PERCENTAGE,10.0
+47,True,Fixed,[8000.0],Blow,1,PERCENTAGE,10.0
+55,True,Range,[],Transaksi Buku - Komisi 10%,14,PERCENTAGE,10.0
+56,True,Range,[],Transaksi Buku - Komisi 10% (2) ,14,PERCENTAGE,10.0
+57,True,Range,[],Transaksi Buku - Komisi 15%,15,PERCENTAGE,15.0
+58,True,Range,[],Transaksi Buku - Komisi 5%,16,PERCENTAGE,5.0
+59,True,Range,[],Transaksi Buku - Komisi 5% (2),16,PERCENTAGE,5.0
+60,True,Range,[],Transaksi Buku - Komisi 0%,17,PERCENTAGE,0.0
+61,True,Range,[],Transaksi Buku - Komisi 10% (3),18,PERCENTAGE,10.0
+62,True,Range,[],Transaksi Buku - Komisi 10% (4),18,PERCENTAGE,10.0
+63,True,Range,[],Transaksi Buku - Komisi 15% (2) ,19,PERCENTAGE,15.0

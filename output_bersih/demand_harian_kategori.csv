@@ -1,0 +1,691 @@
+tanggal,kategori_layanan,jumlah_item,omzet,is_weekend,split
+2026-06-16,PAKET,2,300000.0,False,train
+2026-06-16,Perawatan Badan,4,315000.0,False,train
+2026-06-16,Perawatan Facial Acne,0,0.0,False,train
+2026-06-16,Perawatan Facial Brightening & Anti Aging,5,770000.0,False,train
+2026-06-16,Perawatan Rambut,8,310000.0,False,train
+2026-06-17,PAKET,0,0.0,False,train
+2026-06-17,Perawatan Badan,4,270000.0,False,train
+2026-06-17,Perawatan Facial Acne,0,0.0,False,train
+2026-06-17,Perawatan Facial Brightening & Anti Aging,2,275000.0,False,train
+2026-06-17,Perawatan Rambut,12,675000.0,False,train
+2026-06-18,PAKET,0,0.0,False,train
+2026-06-18,Perawatan Badan,4,280000.0,False,train
+2026-06-18,Perawatan Facial Acne,0,0.0,False,train
+2026-06-18,Perawatan Facial Brightening & Anti Aging,0,0.0,False,train
+2026-06-18,Perawatan Rambut,6,340000.0,False,train
+2026-06-19,PAKET,0,0.0,False,train
+2026-06-19,Perawatan Badan,3,205000.0,False,train
+2026-06-19,Perawatan Facial Acne,1,45000.0,False,train
+2026-06-19,Perawatan Facial Brightening & Anti Aging,1,65000.0,False,train
+2026-06-19,Perawatan Rambut,15,407000.0,False,train
+2026-06-20,PAKET,1,150000.0,True,train
+2026-06-20,Perawatan Badan,1,85000.0,True,train
+2026-06-20,Perawatan Facial Acne,0,0.0,True,train
+2026-06-20,Perawatan Facial Brightening & Anti Aging,2,145000.0,True,train
+2026-06-20,Perawatan Rambut,24,891000.0,True,train
+2026-06-21,PAKET,3,565000.0,True,train
+2026-06-21,Perawatan Badan,3,370000.0,True,train
+2026-06-21,Perawatan Facial Acne,1,125000.0,True,train
+2026-06-21,Perawatan Facial Brightening & Anti Aging,5,490000.0,True,train
+2026-06-21,Perawatan Rambut,21,1042000.0,True,train
+2026-06-22,PAKET,0,0.0,False,train
+2026-06-22,Perawatan Badan,4,130000.0,False,train
+2026-06-22,Perawatan Facial Acne,1,125000.0,False,train
+2026-06-22,Perawatan Facial Brightening & Anti Aging,6,450000.0,False,train
+2026-06-22,Perawatan Rambut,5,210000.0,False,train
+2026-06-23,PAKET,2,340000.0,False,train
+2026-06-23,Perawatan Badan,2,100000.0,False,train
+2026-06-23,Perawatan Facial Acne,0,0.0,False,train
+2026-06-23,Perawatan Facial Brightening & Anti Aging,4,440000.0,False,train
+2026-06-23,Perawatan Rambut,10,305000.0,False,train
+2026-06-24,PAKET,1,195000.0,False,train
+2026-06-24,Perawatan Badan,3,85000.0,False,train
+2026-06-24,Perawatan Facial Acne,0,0.0,False,train
+2026-06-24,Perawatan Facial Brightening & Anti Aging,1,125000.0,False,train
+2026-06-24,Perawatan Rambut,11,745000.0,False,train
+2026-06-25,PAKET,0,0.0,False,train
+2026-06-25,Perawatan Badan,5,315000.0,False,train
+2026-06-25,Perawatan Facial Acne,2,275000.0,False,train
+2026-06-25,Perawatan Facial Brightening & Anti Aging,3,270000.0,False,train
+2026-06-25,Perawatan Rambut,14,417000.0,False,train
+2026-06-26,PAKET,2,445000.0,False,train
+2026-06-26,Perawatan Badan,2,130000.0,False,train
+2026-06-26,Perawatan Facial Acne,0,0.0,False,train
+2026-06-26,Perawatan Facial Brightening & Anti Aging,2,275000.0,False,train
+2026-06-26,Perawatan Rambut,10,475000.0,False,train
+2026-06-27,PAKET,2,345000.0,True,train
+2026-06-27,Perawatan Badan,1,85000.0,True,train
+2026-06-27,Perawatan Facial Acne,1,95000.0,True,train
+2026-06-27,Perawatan Facial Brightening & Anti Aging,6,975000.0,True,train
+2026-06-27,Perawatan Rambut,12,622000.0,True,train
+2026-06-28,PAKET,1,190000.0,True,train
+2026-06-28,Perawatan Badan,2,115000.0,True,train
+2026-06-28,Perawatan Facial Acne,1,45000.0,True,train
+2026-06-28,Perawatan Facial Brightening & Anti Aging,4,465000.0,True,train
+2026-06-28,Perawatan Rambut,15,653000.0,True,train
+2026-06-29,PAKET,1,195000.0,False,train
+2026-06-29,Perawatan Badan,4,285000.0,False,train
+2026-06-29,Perawatan Facial Acne,0,0.0,False,train
+2026-06-29,Perawatan Facial Brightening & Anti Aging,1,50000.0,False,train
+2026-06-29,Perawatan Rambut,11,210000.0,False,train
+2026-06-30,PAKET,1,150000.0,False,train
+2026-06-30,Perawatan Badan,1,130000.0,False,train
+2026-06-30,Perawatan Facial Acne,1,125000.0,False,train
+2026-06-30,Perawatan Facial Brightening & Anti Aging,1,95000.0,False,train
+2026-06-30,Perawatan Rambut,13,367000.0,False,train
+2026-07-01,PAKET,1,185000.0,False,train
+2026-07-01,Perawatan Badan,3,245000.0,False,train
+2026-07-01,Perawatan Facial Acne,0,0.0,False,train
+2026-07-01,Perawatan Facial Brightening & Anti Aging,0,0.0,False,train
+2026-07-01,Perawatan Rambut,5,128000.0,False,train
+2026-07-02,PAKET,0,0.0,False,train
+2026-07-02,Perawatan Badan,1,85000.0,False,train
+2026-07-02,Perawatan Facial Acne,0,0.0,False,train
+2026-07-02,Perawatan Facial Brightening & Anti Aging,4,335000.0,False,train
+2026-07-02,Perawatan Rambut,13,516000.0,False,train
+2026-07-03,PAKET,1,195000.0,False,train
+2026-07-03,Perawatan Badan,2,170000.0,False,train
+2026-07-03,Perawatan Facial Acne,1,45000.0,False,train
+2026-07-03,Perawatan Facial Brightening & Anti Aging,1,50000.0,False,train
+2026-07-03,Perawatan Rambut,16,654000.0,False,train
+2026-07-04,PAKET,1,150000.0,True,train
+2026-07-04,Perawatan Badan,2,145000.0,True,train
+2026-07-04,Perawatan Facial Acne,3,345000.0,True,train
+2026-07-04,Perawatan Facial Brightening & Anti Aging,1,50000.0,True,train
+2026-07-04,Perawatan Rambut,21,778000.0,True,train
+2026-07-05,PAKET,2,445000.0,True,train
+2026-07-05,Perawatan Badan,7,430000.0,True,train
+2026-07-05,Perawatan Facial Acne,1,45000.0,True,train
+2026-07-05,Perawatan Facial Brightening & Anti Aging,2,310000.0,True,train
+2026-07-05,Perawatan Rambut,16,549000.0,True,train
+2026-07-06,PAKET,0,0.0,False,train
+2026-07-06,Perawatan Badan,2,45000.0,False,train
+2026-07-06,Perawatan Facial Acne,0,0.0,False,train
+2026-07-06,Perawatan Facial Brightening & Anti Aging,2,145000.0,False,train
+2026-07-06,Perawatan Rambut,6,207000.0,False,train
+2026-07-07,PAKET,1,250000.0,False,train
+2026-07-07,Perawatan Badan,4,185000.0,False,train
+2026-07-07,Perawatan Facial Acne,0,0.0,False,train
+2026-07-07,Perawatan Facial Brightening & Anti Aging,3,405000.0,False,train
+2026-07-07,Perawatan Rambut,13,620000.0,False,train
+2026-07-08,PAKET,1,250000.0,False,train
+2026-07-08,Perawatan Badan,2,140000.0,False,train
+2026-07-08,Perawatan Facial Acne,0,0.0,False,train
+2026-07-08,Perawatan Facial Brightening & Anti Aging,2,300000.0,False,train
+2026-07-08,Perawatan Rambut,10,662000.0,False,train
+2026-07-09,PAKET,1,250000.0,False,train
+2026-07-09,Perawatan Badan,2,80000.0,False,train
+2026-07-09,Perawatan Facial Acne,2,195000.0,False,train
+2026-07-09,Perawatan Facial Brightening & Anti Aging,1,95000.0,False,train
+2026-07-09,Perawatan Rambut,11,437000.0,False,train
+2026-07-10,PAKET,1,195000.0,False,train
+2026-07-10,Perawatan Badan,5,170000.0,False,train
+2026-07-10,Perawatan Facial Acne,0,0.0,False,train
+2026-07-10,Perawatan Facial Brightening & Anti Aging,1,125000.0,False,train
+2026-07-10,Perawatan Rambut,10,353000.0,False,train
+2026-07-11,PAKET,0,0.0,True,train
+2026-07-11,Perawatan Badan,0,0.0,True,train
+2026-07-11,Perawatan Facial Acne,0,0.0,True,train
+2026-07-11,Perawatan Facial Brightening & Anti Aging,6,760000.0,True,train
+2026-07-11,Perawatan Rambut,17,489000.0,True,train
+2026-07-12,PAKET,0,0.0,True,train
+2026-07-12,Perawatan Badan,6,460000.0,True,train
+2026-07-12,Perawatan Facial Acne,0,0.0,True,train
+2026-07-12,Perawatan Facial Brightening & Anti Aging,0,0.0,True,train
+2026-07-12,Perawatan Rambut,19,574000.0,True,train
+2026-07-13,PAKET,2,390000.0,False,train
+2026-07-13,Perawatan Badan,2,30000.0,False,train
+2026-07-13,Perawatan Facial Acne,0,0.0,False,train
+2026-07-13,Perawatan Facial Brightening & Anti Aging,1,95000.0,False,train
+2026-07-13,Perawatan Rambut,6,297000.0,False,train
+2026-07-14,PAKET,0,0.0,False,train
+2026-07-14,Perawatan Badan,3,300000.0,False,train
+2026-07-14,Perawatan Facial Acne,2,140000.0,False,train
+2026-07-14,Perawatan Facial Brightening & Anti Aging,0,0.0,False,train
+2026-07-14,Perawatan Rambut,14,627000.0,False,train
+2026-07-15,PAKET,0,0.0,False,train
+2026-07-15,Perawatan Badan,0,0.0,False,train
+2026-07-15,Perawatan Facial Acne,1,45000.0,False,train
+2026-07-15,Perawatan Facial Brightening & Anti Aging,2,190000.0,False,train
+2026-07-15,Perawatan Rambut,10,368000.0,False,train
+2026-07-16,PAKET,1,190000.0,False,train
+2026-07-16,Perawatan Badan,4,225000.0,False,train
+2026-07-16,Perawatan Facial Acne,0,0.0,False,train
+2026-07-16,Perawatan Facial Brightening & Anti Aging,4,410000.0,False,train
+2026-07-16,Perawatan Rambut,13,491000.0,False,train
+2026-07-17,PAKET,1,190000.0,False,train
+2026-07-17,Perawatan Badan,3,180000.0,False,train
+2026-07-17,Perawatan Facial Acne,0,0.0,False,train
+2026-07-17,Perawatan Facial Brightening & Anti Aging,5,705000.0,False,train
+2026-07-17,Perawatan Rambut,10,599000.0,False,train
+2026-07-18,PAKET,1,195000.0,True,train
+2026-07-18,Perawatan Badan,3,155000.0,True,train
+2026-07-18,Perawatan Facial Acne,0,0.0,True,train
+2026-07-18,Perawatan Facial Brightening & Anti Aging,2,335000.0,True,train
+2026-07-18,Perawatan Rambut,17,752000.0,True,train
+2026-07-19,PAKET,2,380000.0,True,train
+2026-07-19,Perawatan Badan,7,375000.0,True,train
+2026-07-19,Perawatan Facial Acne,2,195000.0,True,train
+2026-07-19,Perawatan Facial Brightening & Anti Aging,1,125000.0,True,train
+2026-07-19,Perawatan Rambut,21,817000.0,True,train
+2026-07-20,PAKET,0,0.0,False,train
+2026-07-20,Perawatan Badan,1,130000.0,False,train
+2026-07-20,Perawatan Facial Acne,1,125000.0,False,train
+2026-07-20,Perawatan Facial Brightening & Anti Aging,1,125000.0,False,train
+2026-07-20,Perawatan Rambut,10,596000.0,False,train
+2026-07-21,PAKET,0,0.0,False,train
+2026-07-21,Perawatan Badan,2,170000.0,False,train
+2026-07-21,Perawatan Facial Acne,1,150000.0,False,train
+2026-07-21,Perawatan Facial Brightening & Anti Aging,1,65000.0,False,train
+2026-07-21,Perawatan Rambut,12,523000.0,False,train
+2026-07-22,PAKET,1,195000.0,False,train
+2026-07-22,Perawatan Badan,1,80000.0,False,train
+2026-07-22,Perawatan Facial Acne,0,0.0,False,train
+2026-07-22,Perawatan Facial Brightening & Anti Aging,2,190000.0,False,train
+2026-07-22,Perawatan Rambut,4,185000.0,False,train
+2026-07-23,PAKET,1,185000.0,False,train
+2026-07-23,Perawatan Badan,3,80000.0,False,train
+2026-07-23,Perawatan Facial Acne,1,125000.0,False,train
+2026-07-23,Perawatan Facial Brightening & Anti Aging,2,275000.0,False,train
+2026-07-23,Perawatan Rambut,16,989000.0,False,train
+2026-07-24,PAKET,0,0.0,False,train
+2026-07-24,Perawatan Badan,1,15000.0,False,train
+2026-07-24,Perawatan Facial Acne,2,245000.0,False,train
+2026-07-24,Perawatan Facial Brightening & Anti Aging,1,95000.0,False,train
+2026-07-24,Perawatan Rambut,17,644000.0,False,train
+2026-07-25,PAKET,3,650000.0,True,train
+2026-07-25,Perawatan Badan,5,415000.0,True,train
+2026-07-25,Perawatan Facial Acne,2,195000.0,True,train
+2026-07-25,Perawatan Facial Brightening & Anti Aging,2,190000.0,True,train
+2026-07-25,Perawatan Rambut,19,542000.0,True,train
+2026-07-26,PAKET,0,0.0,True,train
+2026-07-26,Perawatan Badan,1,80000.0,True,train
+2026-07-26,Perawatan Facial Acne,1,125000.0,True,train
+2026-07-26,Perawatan Facial Brightening & Anti Aging,5,490000.0,True,train
+2026-07-26,Perawatan Rambut,22,971000.0,True,train
+2026-07-27,PAKET,2,380000.0,False,train
+2026-07-27,Perawatan Badan,4,200000.0,False,train
+2026-07-27,Perawatan Facial Acne,1,45000.0,False,train
+2026-07-27,Perawatan Facial Brightening & Anti Aging,1,125000.0,False,train
+2026-07-27,Perawatan Rambut,10,490000.0,False,train
+2026-07-28,PAKET,0,0.0,False,train
+2026-07-28,Perawatan Badan,3,225000.0,False,train
+2026-07-28,Perawatan Facial Acne,0,0.0,False,train
+2026-07-28,Perawatan Facial Brightening & Anti Aging,2,245000.0,False,train
+2026-07-28,Perawatan Rambut,14,447000.0,False,train
+2026-07-29,PAKET,0,0.0,False,train
+2026-07-29,Perawatan Badan,2,165000.0,False,train
+2026-07-29,Perawatan Facial Acne,1,95000.0,False,train
+2026-07-29,Perawatan Facial Brightening & Anti Aging,4,495000.0,False,train
+2026-07-29,Perawatan Rambut,13,473000.0,False,train
+2026-07-30,PAKET,0,0.0,False,train
+2026-07-30,Perawatan Badan,1,40000.0,False,train
+2026-07-30,Perawatan Facial Acne,2,140000.0,False,train
+2026-07-30,Perawatan Facial Brightening & Anti Aging,0,0.0,False,train
+2026-07-30,Perawatan Rambut,6,230000.0,False,train
+2026-07-31,PAKET,0,0.0,False,train
+2026-07-31,Perawatan Badan,0,0.0,False,train
+2026-07-31,Perawatan Facial Acne,1,95000.0,False,train
+2026-07-31,Perawatan Facial Brightening & Anti Aging,2,220000.0,False,train
+2026-07-31,Perawatan Rambut,13,793000.0,False,train
+2026-08-01,PAKET,1,185000.0,True,train
+2026-08-01,Perawatan Badan,2,165000.0,True,train
+2026-08-01,Perawatan Facial Acne,0,0.0,True,train
+2026-08-01,Perawatan Facial Brightening & Anti Aging,2,250000.0,True,train
+2026-08-01,Perawatan Rambut,14,414000.0,True,train
+2026-08-02,PAKET,0,0.0,True,train
+2026-08-02,Perawatan Badan,3,195000.0,True,train
+2026-08-02,Perawatan Facial Acne,1,45000.0,True,train
+2026-08-02,Perawatan Facial Brightening & Anti Aging,1,50000.0,True,train
+2026-08-02,Perawatan Rambut,17,726000.0,True,train
+2026-08-03,PAKET,0,0.0,False,train
+2026-08-03,Perawatan Badan,3,315000.0,False,train
+2026-08-03,Perawatan Facial Acne,0,0.0,False,train
+2026-08-03,Perawatan Facial Brightening & Anti Aging,2,250000.0,False,train
+2026-08-03,Perawatan Rambut,7,270000.0,False,train
+2026-08-04,PAKET,0,0.0,False,train
+2026-08-04,Perawatan Badan,2,145000.0,False,train
+2026-08-04,Perawatan Facial Acne,1,45000.0,False,train
+2026-08-04,Perawatan Facial Brightening & Anti Aging,1,95000.0,False,train
+2026-08-04,Perawatan Rambut,13,585000.0,False,train
+2026-08-05,PAKET,0,0.0,False,train
+2026-08-05,Perawatan Badan,1,85000.0,False,train
+2026-08-05,Perawatan Facial Acne,1,45000.0,False,train
+2026-08-05,Perawatan Facial Brightening & Anti Aging,1,95000.0,False,train
+2026-08-05,Perawatan Rambut,8,408000.0,False,train
+2026-08-06,PAKET,1,195000.0,False,train
+2026-08-06,Perawatan Badan,3,185000.0,False,train
+2026-08-06,Perawatan Facial Acne,0,0.0,False,train
+2026-08-06,Perawatan Facial Brightening & Anti Aging,3,300000.0,False,train
+2026-08-06,Perawatan Rambut,17,517000.0,False,train
+2026-08-07,PAKET,0,0.0,False,train
+2026-08-07,Perawatan Badan,1,85000.0,False,train
+2026-08-07,Perawatan Facial Acne,0,0.0,False,train
+2026-08-07,Perawatan Facial Brightening & Anti Aging,3,270000.0,False,train
+2026-08-07,Perawatan Rambut,19,589000.0,False,train
+2026-08-08,PAKET,2,380000.0,True,train
+2026-08-08,Perawatan Badan,4,375000.0,True,train
+2026-08-08,Perawatan Facial Acne,0,0.0,True,train
+2026-08-08,Perawatan Facial Brightening & Anti Aging,2,145000.0,True,train
+2026-08-08,Perawatan Rambut,13,738000.0,True,train
+2026-08-09,PAKET,0,0.0,True,train
+2026-08-09,Perawatan Badan,5,445000.0,True,train
+2026-08-09,Perawatan Facial Acne,2,195000.0,True,train
+2026-08-09,Perawatan Facial Brightening & Anti Aging,0,0.0,True,train
+2026-08-09,Perawatan Rambut,14,697000.0,True,train
+2026-08-10,PAKET,1,150000.0,False,train
+2026-08-10,Perawatan Badan,4,195000.0,False,train
+2026-08-10,Perawatan Facial Acne,1,125000.0,False,train
+2026-08-10,Perawatan Facial Brightening & Anti Aging,1,95000.0,False,train
+2026-08-10,Perawatan Rambut,15,547000.0,False,train
+2026-08-11,PAKET,0,0.0,False,train
+2026-08-11,Perawatan Badan,4,270000.0,False,train
+2026-08-11,Perawatan Facial Acne,1,45000.0,False,train
+2026-08-11,Perawatan Facial Brightening & Anti Aging,3,490000.0,False,train
+2026-08-11,Perawatan Rambut,11,317000.0,False,train
+2026-08-12,PAKET,0,0.0,False,train
+2026-08-12,Perawatan Badan,1,30000.0,False,train
+2026-08-12,Perawatan Facial Acne,0,0.0,False,train
+2026-08-12,Perawatan Facial Brightening & Anti Aging,1,50000.0,False,train
+2026-08-12,Perawatan Rambut,11,475000.0,False,train
+2026-08-13,PAKET,0,0.0,False,train
+2026-08-13,Perawatan Badan,2,50000.0,False,train
+2026-08-13,Perawatan Facial Acne,0,0.0,False,train
+2026-08-13,Perawatan Facial Brightening & Anti Aging,1,125000.0,False,train
+2026-08-13,Perawatan Rambut,18,359000.0,False,train
+2026-08-14,PAKET,0,0.0,False,train
+2026-08-14,Perawatan Badan,1,130000.0,False,train
+2026-08-14,Perawatan Facial Acne,3,235000.0,False,train
+2026-08-14,Perawatan Facial Brightening & Anti Aging,2,300000.0,False,train
+2026-08-14,Perawatan Rambut,13,462000.0,False,train
+2026-08-15,PAKET,0,0.0,True,train
+2026-08-15,Perawatan Badan,2,120000.0,True,train
+2026-08-15,Perawatan Facial Acne,0,0.0,True,train
+2026-08-15,Perawatan Facial Brightening & Anti Aging,5,705000.0,True,train
+2026-08-15,Perawatan Rambut,20,700000.0,True,train
+2026-08-16,PAKET,1,150000.0,True,train
+2026-08-16,Perawatan Badan,5,340000.0,True,train
+2026-08-16,Perawatan Facial Acne,1,95000.0,True,train
+2026-08-16,Perawatan Facial Brightening & Anti Aging,3,345000.0,True,train
+2026-08-16,Perawatan Rambut,25,1095000.0,True,train
+2026-08-17,PAKET,1,190000.0,False,train
+2026-08-17,Perawatan Badan,3,155000.0,False,train
+2026-08-17,Perawatan Facial Acne,1,45000.0,False,train
+2026-08-17,Perawatan Facial Brightening & Anti Aging,8,805000.0,False,train
+2026-08-17,Perawatan Rambut,16,613000.0,False,train
+2026-08-18,PAKET,1,250000.0,False,train
+2026-08-18,Perawatan Badan,0,0.0,False,train
+2026-08-18,Perawatan Facial Acne,2,140000.0,False,train
+2026-08-18,Perawatan Facial Brightening & Anti Aging,3,345000.0,False,train
+2026-08-18,Perawatan Rambut,5,202000.0,False,train
+2026-08-19,PAKET,0,0.0,False,train
+2026-08-19,Perawatan Badan,5,320000.0,False,train
+2026-08-19,Perawatan Facial Acne,2,170000.0,False,train
+2026-08-19,Perawatan Facial Brightening & Anti Aging,0,0.0,False,train
+2026-08-19,Perawatan Rambut,13,371000.0,False,train
+2026-08-20,PAKET,0,0.0,False,train
+2026-08-20,Perawatan Badan,2,165000.0,False,train
+2026-08-20,Perawatan Facial Acne,2,140000.0,False,train
+2026-08-20,Perawatan Facial Brightening & Anti Aging,3,240000.0,False,train
+2026-08-20,Perawatan Rambut,16,797000.0,False,train
+2026-08-21,PAKET,1,185000.0,False,train
+2026-08-21,Perawatan Badan,3,300000.0,False,train
+2026-08-21,Perawatan Facial Acne,3,235000.0,False,train
+2026-08-21,Perawatan Facial Brightening & Anti Aging,1,50000.0,False,train
+2026-08-21,Perawatan Rambut,6,215000.0,False,train
+2026-08-22,PAKET,3,530000.0,True,train
+2026-08-22,Perawatan Badan,4,125000.0,True,train
+2026-08-22,Perawatan Facial Acne,0,0.0,True,train
+2026-08-22,Perawatan Facial Brightening & Anti Aging,6,840000.0,True,train
+2026-08-22,Perawatan Rambut,14,853000.0,True,train
+2026-08-23,PAKET,2,385000.0,True,train
+2026-08-23,Perawatan Badan,2,160000.0,True,train
+2026-08-23,Perawatan Facial Acne,2,140000.0,True,train
+2026-08-23,Perawatan Facial Brightening & Anti Aging,5,535000.0,True,train
+2026-08-23,Perawatan Rambut,12,375000.0,True,train
+2026-08-24,PAKET,2,380000.0,False,train
+2026-08-24,Perawatan Badan,2,100000.0,False,train
+2026-08-24,Perawatan Facial Acne,0,0.0,False,train
+2026-08-24,Perawatan Facial Brightening & Anti Aging,2,245000.0,False,train
+2026-08-24,Perawatan Rambut,11,416000.0,False,train
+2026-08-25,PAKET,3,620000.0,False,train
+2026-08-25,Perawatan Badan,3,185000.0,False,train
+2026-08-25,Perawatan Facial Acne,0,0.0,False,train
+2026-08-25,Perawatan Facial Brightening & Anti Aging,2,160000.0,False,train
+2026-08-25,Perawatan Rambut,12,924000.0,False,train
+2026-08-26,PAKET,2,400000.0,False,train
+2026-08-26,Perawatan Badan,7,425000.0,False,train
+2026-08-26,Perawatan Facial Acne,2,275000.0,False,train
+2026-08-26,Perawatan Facial Brightening & Anti Aging,3,285000.0,False,train
+2026-08-26,Perawatan Rambut,17,402000.0,False,train
+2026-08-27,PAKET,1,150000.0,False,train
+2026-08-27,Perawatan Badan,4,220000.0,False,train
+2026-08-27,Perawatan Facial Acne,2,275000.0,False,train
+2026-08-27,Perawatan Facial Brightening & Anti Aging,2,145000.0,False,train
+2026-08-27,Perawatan Rambut,13,499000.0,False,train
+2026-08-28,PAKET,1,195000.0,False,train
+2026-08-28,Perawatan Badan,2,170000.0,False,train
+2026-08-28,Perawatan Facial Acne,0,0.0,False,train
+2026-08-28,Perawatan Facial Brightening & Anti Aging,1,125000.0,False,train
+2026-08-28,Perawatan Rambut,12,456000.0,False,train
+2026-08-29,PAKET,0,0.0,True,train
+2026-08-29,Perawatan Badan,7,270000.0,True,train
+2026-08-29,Perawatan Facial Acne,2,190000.0,True,train
+2026-08-29,Perawatan Facial Brightening & Anti Aging,4,470000.0,True,train
+2026-08-29,Perawatan Rambut,19,557000.0,True,train
+2026-08-30,PAKET,0,0.0,True,train
+2026-08-30,Perawatan Badan,5,365000.0,True,train
+2026-08-30,Perawatan Facial Acne,3,235000.0,True,train
+2026-08-30,Perawatan Facial Brightening & Anti Aging,2,220000.0,True,train
+2026-08-30,Perawatan Rambut,32,936000.0,True,train
+2026-08-31,PAKET,0,0.0,False,train
+2026-08-31,Perawatan Badan,0,0.0,False,train
+2026-08-31,Perawatan Facial Acne,0,0.0,False,train
+2026-08-31,Perawatan Facial Brightening & Anti Aging,0,0.0,False,train
+2026-08-31,Perawatan Rambut,19,737000.0,False,train
+2026-09-01,PAKET,0,0.0,False,train
+2026-09-01,Perawatan Badan,3,140000.0,False,train
+2026-09-01,Perawatan Facial Acne,0,0.0,False,train
+2026-09-01,Perawatan Facial Brightening & Anti Aging,2,175000.0,False,train
+2026-09-01,Perawatan Rambut,15,802000.0,False,train
+2026-09-02,PAKET,0,0.0,False,train
+2026-09-02,Perawatan Badan,3,155000.0,False,train
+2026-09-02,Perawatan Facial Acne,1,45000.0,False,train
+2026-09-02,Perawatan Facial Brightening & Anti Aging,2,175000.0,False,train
+2026-09-02,Perawatan Rambut,8,252000.0,False,train
+2026-09-03,PAKET,0,0.0,False,train
+2026-09-03,Perawatan Badan,4,295000.0,False,train
+2026-09-03,Perawatan Facial Acne,1,125000.0,False,train
+2026-09-03,Perawatan Facial Brightening & Anti Aging,3,385000.0,False,train
+2026-09-03,Perawatan Rambut,14,428000.0,False,train
+2026-09-04,PAKET,0,0.0,False,train
+2026-09-04,Perawatan Badan,1,85000.0,False,train
+2026-09-04,Perawatan Facial Acne,2,170000.0,False,train
+2026-09-04,Perawatan Facial Brightening & Anti Aging,1,125000.0,False,train
+2026-09-04,Perawatan Rambut,13,482000.0,False,train
+2026-09-05,PAKET,4,935000.0,True,train
+2026-09-05,Perawatan Badan,5,400000.0,True,train
+2026-09-05,Perawatan Facial Acne,1,95000.0,True,train
+2026-09-05,Perawatan Facial Brightening & Anti Aging,2,190000.0,True,train
+2026-09-05,Perawatan Rambut,13,354000.0,True,train
+2026-09-06,PAKET,2,300000.0,True,train
+2026-09-06,Perawatan Badan,3,180000.0,True,train
+2026-09-06,Perawatan Facial Acne,1,125000.0,True,train
+2026-09-06,Perawatan Facial Brightening & Anti Aging,5,415000.0,True,train
+2026-09-06,Perawatan Rambut,15,420000.0,True,train
+2026-09-07,PAKET,1,190000.0,False,train
+2026-09-07,Perawatan Badan,1,85000.0,False,train
+2026-09-07,Perawatan Facial Acne,1,45000.0,False,train
+2026-09-07,Perawatan Facial Brightening & Anti Aging,2,190000.0,False,train
+2026-09-07,Perawatan Rambut,12,370000.0,False,train
+2026-09-08,PAKET,0,0.0,False,train
+2026-09-08,Perawatan Badan,3,45000.0,False,train
+2026-09-08,Perawatan Facial Acne,1,95000.0,False,train
+2026-09-08,Perawatan Facial Brightening & Anti Aging,0,0.0,False,train
+2026-09-08,Perawatan Rambut,6,205000.0,False,train
+2026-09-09,PAKET,1,195000.0,False,train
+2026-09-09,Perawatan Badan,0,0.0,False,train
+2026-09-09,Perawatan Facial Acne,1,95000.0,False,train
+2026-09-09,Perawatan Facial Brightening & Anti Aging,3,300000.0,False,train
+2026-09-09,Perawatan Rambut,11,269000.0,False,train
+2026-09-10,PAKET,2,435000.0,False,train
+2026-09-10,Perawatan Badan,1,15000.0,False,train
+2026-09-10,Perawatan Facial Acne,2,190000.0,False,train
+2026-09-10,Perawatan Facial Brightening & Anti Aging,1,95000.0,False,train
+2026-09-10,Perawatan Rambut,15,624000.0,False,train
+2026-09-11,PAKET,1,195000.0,False,train
+2026-09-11,Perawatan Badan,0,0.0,False,train
+2026-09-11,Perawatan Facial Acne,1,45000.0,False,train
+2026-09-11,Perawatan Facial Brightening & Anti Aging,1,185000.0,False,train
+2026-09-11,Perawatan Rambut,9,186000.0,False,train
+2026-09-12,PAKET,0,0.0,True,train
+2026-09-12,Perawatan Badan,3,185000.0,True,train
+2026-09-12,Perawatan Facial Acne,2,250000.0,True,train
+2026-09-12,Perawatan Facial Brightening & Anti Aging,1,95000.0,True,train
+2026-09-12,Perawatan Rambut,16,685000.0,True,train
+2026-09-13,PAKET,1,250000.0,True,train
+2026-09-13,Perawatan Badan,2,100000.0,True,train
+2026-09-13,Perawatan Facial Acne,0,0.0,True,train
+2026-09-13,Perawatan Facial Brightening & Anti Aging,5,520000.0,True,train
+2026-09-13,Perawatan Rambut,17,508000.0,True,train
+2026-09-14,PAKET,1,195000.0,False,train
+2026-09-14,Perawatan Badan,5,275000.0,False,train
+2026-09-14,Perawatan Facial Acne,0,0.0,False,train
+2026-09-14,Perawatan Facial Brightening & Anti Aging,0,0.0,False,train
+2026-09-14,Perawatan Rambut,16,855000.0,False,train
+2026-09-15,PAKET,0,0.0,False,train
+2026-09-15,Perawatan Badan,1,80000.0,False,train
+2026-09-15,Perawatan Facial Acne,0,0.0,False,train
+2026-09-15,Perawatan Facial Brightening & Anti Aging,2,245000.0,False,train
+2026-09-15,Perawatan Rambut,9,597000.0,False,train
+2026-09-16,PAKET,0,0.0,False,train
+2026-09-16,Perawatan Badan,2,30000.0,False,train
+2026-09-16,Perawatan Facial Acne,0,0.0,False,train
+2026-09-16,Perawatan Facial Brightening & Anti Aging,3,385000.0,False,train
+2026-09-16,Perawatan Rambut,7,270000.0,False,train
+2026-09-17,PAKET,0,0.0,False,train
+2026-09-17,Perawatan Badan,1,15000.0,False,train
+2026-09-17,Perawatan Facial Acne,2,140000.0,False,train
+2026-09-17,Perawatan Facial Brightening & Anti Aging,2,175000.0,False,train
+2026-09-17,Perawatan Rambut,14,701000.0,False,train
+2026-09-18,PAKET,0,0.0,False,train
+2026-09-18,Perawatan Badan,2,115000.0,False,train
+2026-09-18,Perawatan Facial Acne,0,0.0,False,train
+2026-09-18,Perawatan Facial Brightening & Anti Aging,0,0.0,False,train
+2026-09-18,Perawatan Rambut,9,230000.0,False,train
+2026-09-19,PAKET,0,0.0,True,train
+2026-09-19,Perawatan Badan,2,110000.0,True,train
+2026-09-19,Perawatan Facial Acne,1,95000.0,True,train
+2026-09-19,Perawatan Facial Brightening & Anti Aging,2,215000.0,True,train
+2026-09-19,Perawatan Rambut,13,443000.0,True,train
+2026-09-20,PAKET,1,185000.0,True,train
+2026-09-20,Perawatan Badan,4,215000.0,True,train
+2026-09-20,Perawatan Facial Acne,1,45000.0,True,train
+2026-09-20,Perawatan Facial Brightening & Anti Aging,5,650000.0,True,train
+2026-09-20,Perawatan Rambut,16,468000.0,True,train
+2026-09-21,PAKET,0,0.0,False,train
+2026-09-21,Perawatan Badan,2,185000.0,False,train
+2026-09-21,Perawatan Facial Acne,2,220000.0,False,train
+2026-09-21,Perawatan Facial Brightening & Anti Aging,0,0.0,False,train
+2026-09-21,Perawatan Rambut,10,362000.0,False,train
+2026-09-22,PAKET,0,0.0,False,train
+2026-09-22,Perawatan Badan,1,30000.0,False,train
+2026-09-22,Perawatan Facial Acne,1,150000.0,False,train
+2026-09-22,Perawatan Facial Brightening & Anti Aging,4,335000.0,False,train
+2026-09-22,Perawatan Rambut,16,468000.0,False,train
+2026-09-23,PAKET,0,0.0,False,train
+2026-09-23,Perawatan Badan,5,340000.0,False,train
+2026-09-23,Perawatan Facial Acne,0,0.0,False,train
+2026-09-23,Perawatan Facial Brightening & Anti Aging,2,365000.0,False,train
+2026-09-23,Perawatan Rambut,11,583000.0,False,train
+2026-09-24,PAKET,2,390000.0,False,train
+2026-09-24,Perawatan Badan,2,125000.0,False,train
+2026-09-24,Perawatan Facial Acne,1,45000.0,False,train
+2026-09-24,Perawatan Facial Brightening & Anti Aging,3,375000.0,False,train
+2026-09-24,Perawatan Rambut,10,283000.0,False,train
+2026-09-25,PAKET,0,0.0,False,train
+2026-09-25,Perawatan Badan,4,215000.0,False,train
+2026-09-25,Perawatan Facial Acne,1,45000.0,False,train
+2026-09-25,Perawatan Facial Brightening & Anti Aging,5,650000.0,False,train
+2026-09-25,Perawatan Rambut,8,320000.0,False,train
+2026-09-26,PAKET,2,400000.0,True,train
+2026-09-26,Perawatan Badan,4,215000.0,True,train
+2026-09-26,Perawatan Facial Acne,1,150000.0,True,train
+2026-09-26,Perawatan Facial Brightening & Anti Aging,3,340000.0,True,train
+2026-09-26,Perawatan Rambut,13,345000.0,True,train
+2026-09-27,PAKET,0,0.0,True,train
+2026-09-27,Perawatan Badan,6,425000.0,True,train
+2026-09-27,Perawatan Facial Acne,0,0.0,True,train
+2026-09-27,Perawatan Facial Brightening & Anti Aging,1,150000.0,True,train
+2026-09-27,Perawatan Rambut,18,703000.0,True,train
+2026-09-28,PAKET,2,380000.0,False,train
+2026-09-28,Perawatan Badan,2,135000.0,False,train
+2026-09-28,Perawatan Facial Acne,0,0.0,False,train
+2026-09-28,Perawatan Facial Brightening & Anti Aging,2,190000.0,False,train
+2026-09-28,Perawatan Rambut,8,430000.0,False,train
+2026-09-29,PAKET,0,0.0,False,train
+2026-09-29,Perawatan Badan,2,65000.0,False,train
+2026-09-29,Perawatan Facial Acne,0,0.0,False,train
+2026-09-29,Perawatan Facial Brightening & Anti Aging,1,150000.0,False,train
+2026-09-29,Perawatan Rambut,12,726000.0,False,train
+2026-09-30,PAKET,0,0.0,False,train
+2026-09-30,Perawatan Badan,1,40000.0,False,train
+2026-09-30,Perawatan Facial Acne,2,250000.0,False,train
+2026-09-30,Perawatan Facial Brightening & Anti Aging,4,470000.0,False,train
+2026-09-30,Perawatan Rambut,12,652000.0,False,train
+2026-10-01,PAKET,0,0.0,False,train
+2026-10-01,Perawatan Badan,0,0.0,False,train
+2026-10-01,Perawatan Facial Acne,1,125000.0,False,train
+2026-10-01,Perawatan Facial Brightening & Anti Aging,2,245000.0,False,train
+2026-10-01,Perawatan Rambut,11,432000.0,False,train
+2026-10-02,PAKET,0,0.0,False,test
+2026-10-02,Perawatan Badan,3,250000.0,False,test
+2026-10-02,Perawatan Facial Acne,1,150000.0,False,test
+2026-10-02,Perawatan Facial Brightening & Anti Aging,2,250000.0,False,test
+2026-10-02,Perawatan Rambut,8,310000.0,False,test
+2026-10-03,PAKET,1,195000.0,True,test
+2026-10-03,Perawatan Badan,2,180000.0,True,test
+2026-10-03,Perawatan Facial Acne,1,45000.0,True,test
+2026-10-03,Perawatan Facial Brightening & Anti Aging,1,125000.0,True,test
+2026-10-03,Perawatan Rambut,12,288000.0,True,test
+2026-10-04,PAKET,0,0.0,True,test
+2026-10-04,Perawatan Badan,4,145000.0,True,test
+2026-10-04,Perawatan Facial Acne,2,195000.0,True,test
+2026-10-04,Perawatan Facial Brightening & Anti Aging,5,585000.0,True,test
+2026-10-04,Perawatan Rambut,20,920000.0,True,test
+2026-10-05,PAKET,0,0.0,False,test
+2026-10-05,Perawatan Badan,2,95000.0,False,test
+2026-10-05,Perawatan Facial Acne,1,125000.0,False,test
+2026-10-05,Perawatan Facial Brightening & Anti Aging,3,315000.0,False,test
+2026-10-05,Perawatan Rambut,12,354000.0,False,test
+2026-10-06,PAKET,1,150000.0,False,test
+2026-10-06,Perawatan Badan,1,85000.0,False,test
+2026-10-06,Perawatan Facial Acne,1,45000.0,False,test
+2026-10-06,Perawatan Facial Brightening & Anti Aging,5,520000.0,False,test
+2026-10-06,Perawatan Rambut,9,237000.0,False,test
+2026-10-07,PAKET,0,0.0,False,test
+2026-10-07,Perawatan Badan,1,40000.0,False,test
+2026-10-07,Perawatan Facial Acne,0,0.0,False,test
+2026-10-07,Perawatan Facial Brightening & Anti Aging,1,125000.0,False,test
+2026-10-07,Perawatan Rambut,18,598000.0,False,test
+2026-10-08,PAKET,2,385000.0,False,test
+2026-10-08,Perawatan Badan,1,85000.0,False,test
+2026-10-08,Perawatan Facial Acne,0,0.0,False,test
+2026-10-08,Perawatan Facial Brightening & Anti Aging,5,595000.0,False,test
+2026-10-08,Perawatan Rambut,7,112000.0,False,test
+2026-10-09,PAKET,1,150000.0,False,test
+2026-10-09,Perawatan Badan,2,165000.0,False,test
+2026-10-09,Perawatan Facial Acne,0,0.0,False,test
+2026-10-09,Perawatan Facial Brightening & Anti Aging,3,375000.0,False,test
+2026-10-09,Perawatan Rambut,12,635000.0,False,test
+2026-10-10,PAKET,0,0.0,True,test
+2026-10-10,Perawatan Badan,1,80000.0,True,test
+2026-10-10,Perawatan Facial Acne,1,45000.0,True,test
+2026-10-10,Perawatan Facial Brightening & Anti Aging,3,395000.0,True,test
+2026-10-10,Perawatan Rambut,11,545000.0,True,test
+2026-10-11,PAKET,1,195000.0,True,test
+2026-10-11,Perawatan Badan,4,320000.0,True,test
+2026-10-11,Perawatan Facial Acne,2,190000.0,True,test
+2026-10-11,Perawatan Facial Brightening & Anti Aging,3,240000.0,True,test
+2026-10-11,Perawatan Rambut,19,698000.0,True,test
+2026-10-12,PAKET,0,0.0,False,test
+2026-10-12,Perawatan Badan,5,250000.0,False,test
+2026-10-12,Perawatan Facial Acne,1,95000.0,False,test
+2026-10-12,Perawatan Facial Brightening & Anti Aging,1,185000.0,False,test
+2026-10-12,Perawatan Rambut,12,405000.0,False,test
+2026-10-13,PAKET,0,0.0,False,test
+2026-10-13,Perawatan Badan,0,0.0,False,test
+2026-10-13,Perawatan Facial Acne,0,0.0,False,test
+2026-10-13,Perawatan Facial Brightening & Anti Aging,1,50000.0,False,test
+2026-10-13,Perawatan Rambut,16,626000.0,False,test
+2026-10-14,PAKET,0,0.0,False,test
+2026-10-14,Perawatan Badan,2,115000.0,False,test
+2026-10-14,Perawatan Facial Acne,0,0.0,False,test
+2026-10-14,Perawatan Facial Brightening & Anti Aging,4,365000.0,False,test
+2026-10-14,Perawatan Rambut,15,505000.0,False,test
+2026-10-15,PAKET,2,335000.0,False,test
+2026-10-15,Perawatan Badan,0,0.0,False,test
+2026-10-15,Perawatan Facial Acne,1,150000.0,False,test
+2026-10-15,Perawatan Facial Brightening & Anti Aging,2,300000.0,False,test
+2026-10-15,Perawatan Rambut,12,406000.0,False,test
+2026-10-16,PAKET,1,190000.0,False,test
+2026-10-16,Perawatan Badan,1,15000.0,False,test
+2026-10-16,Perawatan Facial Acne,0,0.0,False,test
+2026-10-16,Perawatan Facial Brightening & Anti Aging,2,220000.0,False,test
+2026-10-16,Perawatan Rambut,13,482000.0,False,test
+2026-10-17,PAKET,2,385000.0,True,test
+2026-10-17,Perawatan Badan,5,430000.0,True,test
+2026-10-17,Perawatan Facial Acne,0,0.0,True,test
+2026-10-17,Perawatan Facial Brightening & Anti Aging,3,430000.0,True,test
+2026-10-17,Perawatan Rambut,16,594000.0,True,test
+2026-10-18,PAKET,0,0.0,True,test
+2026-10-18,Perawatan Badan,3,185000.0,True,test
+2026-10-18,Perawatan Facial Acne,0,0.0,True,test
+2026-10-18,Perawatan Facial Brightening & Anti Aging,1,50000.0,True,test
+2026-10-18,Perawatan Rambut,17,697000.0,True,test
+2026-10-19,PAKET,1,250000.0,False,test
+2026-10-19,Perawatan Badan,4,400000.0,False,test
+2026-10-19,Perawatan Facial Acne,0,0.0,False,test
+2026-10-19,Perawatan Facial Brightening & Anti Aging,1,50000.0,False,test
+2026-10-19,Perawatan Rambut,12,485000.0,False,test
+2026-10-20,PAKET,0,0.0,False,test
+2026-10-20,Perawatan Badan,1,85000.0,False,test
+2026-10-20,Perawatan Facial Acne,0,0.0,False,test
+2026-10-20,Perawatan Facial Brightening & Anti Aging,0,0.0,False,test
+2026-10-20,Perawatan Rambut,14,439000.0,False,test
+2026-10-21,PAKET,1,150000.0,False,test
+2026-10-21,Perawatan Badan,2,145000.0,False,test
+2026-10-21,Perawatan Facial Acne,0,0.0,False,test
+2026-10-21,Perawatan Facial Brightening & Anti Aging,1,125000.0,False,test
+2026-10-21,Perawatan Rambut,12,482000.0,False,test
+2026-10-22,PAKET,0,0.0,False,test
+2026-10-22,Perawatan Badan,2,65000.0,False,test
+2026-10-22,Perawatan Facial Acne,1,45000.0,False,test
+2026-10-22,Perawatan Facial Brightening & Anti Aging,0,0.0,False,test
+2026-10-22,Perawatan Rambut,12,760000.0,False,test
+2026-10-23,PAKET,1,150000.0,False,test
+2026-10-23,Perawatan Badan,2,115000.0,False,test
+2026-10-23,Perawatan Facial Acne,2,170000.0,False,test
+2026-10-23,Perawatan Facial Brightening & Anti Aging,3,405000.0,False,test
+2026-10-23,Perawatan Rambut,7,158000.0,False,test
+2026-10-24,PAKET,2,335000.0,True,test
+2026-10-24,Perawatan Badan,3,275000.0,True,test
+2026-10-24,Perawatan Facial Acne,0,0.0,True,test
+2026-10-24,Perawatan Facial Brightening & Anti Aging,5,560000.0,True,test
+2026-10-24,Perawatan Rambut,17,533000.0,True,test
+2026-10-25,PAKET,0,0.0,True,test
+2026-10-25,Perawatan Badan,3,255000.0,True,test
+2026-10-25,Perawatan Facial Acne,3,185000.0,True,test
+2026-10-25,Perawatan Facial Brightening & Anti Aging,3,370000.0,True,test
+2026-10-25,Perawatan Rambut,25,873000.0,True,test
+2026-10-26,PAKET,1,195000.0,False,test
+2026-10-26,Perawatan Badan,2,110000.0,False,test
+2026-10-26,Perawatan Facial Acne,2,190000.0,False,test
+2026-10-26,Perawatan Facial Brightening & Anti Aging,3,250000.0,False,test
+2026-10-26,Perawatan Rambut,11,468000.0,False,test
+2026-10-27,PAKET,1,250000.0,False,test
+2026-10-27,Perawatan Badan,0,0.0,False,test
+2026-10-27,Perawatan Facial Acne,1,125000.0,False,test
+2026-10-27,Perawatan Facial Brightening & Anti Aging,2,335000.0,False,test
+2026-10-27,Perawatan Rambut,14,366000.0,False,test
+2026-10-28,PAKET,2,345000.0,False,test
+2026-10-28,Perawatan Badan,6,365000.0,False,test
+2026-10-28,Perawatan Facial Acne,0,0.0,False,test
+2026-10-28,Perawatan Facial Brightening & Anti Aging,3,370000.0,False,test
+2026-10-28,Perawatan Rambut,15,387000.0,False,test
+2026-10-29,PAKET,3,585000.0,False,test
+2026-10-29,Perawatan Badan,2,95000.0,False,test
+2026-10-29,Perawatan Facial Acne,1,95000.0,False,test
+2026-10-29,Perawatan Facial Brightening & Anti Aging,0,0.0,False,test
+2026-10-29,Perawatan Rambut,11,347000.0,False,test
+2026-10-30,PAKET,1,190000.0,False,test
+2026-10-30,Perawatan Badan,0,0.0,False,test
+2026-10-30,Perawatan Facial Acne,1,95000.0,False,test
+2026-10-30,Perawatan Facial Brightening & Anti Aging,0,0.0,False,test
+2026-10-30,Perawatan Rambut,12,342000.0,False,test
+2026-10-31,PAKET,1,195000.0,True,test
+2026-10-31,Perawatan Badan,6,525000.0,True,test
+2026-10-31,Perawatan Facial Acne,2,140000.0,True,test
+2026-10-31,Perawatan Facial Brightening & Anti Aging,5,460000.0,True,test
+2026-10-31,Perawatan Rambut,20,625000.0,True,test

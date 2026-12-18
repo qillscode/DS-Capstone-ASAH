@@ -1,0 +1,255 @@
+id,address,last_visit_date,name,phone_number,total_visit_count,visit_count,birth_date
+1,-,2026-10-31 20:50:17,Pelanggan Umum / Non Member,-,2262,263,
+2,Citayam (dummy),2026-09-23 14:38:57,Rina Kusuma,0881-2905-1577,3,0,13-10-2005
+3,Pabuaran (dummy),2026-10-15 17:02:24,Nadia Pratiwi,+6283818349580,6,1,1985-06-10
+4,Pabuaran (dummy),2026-09-17 16:07:59,  Ratna Azzahra  , 085789185073,2,0,15-01-1989
+5,Rawa Panjang (dummy),2026-10-28 19:53:29,Rina Syahputri,6283828253353,7,10,
+6,Susukan (dummy),2026-10-28 10:36:45,Maya Syahputri,0896-5656-8114,2,5,2024-03-10
+7,Susukan (dummy),2026-10-10 09:00:24,  Amelia Utami  ,089678481668,4,1,24-11-1995
+8,Bojonggede (dummy),2026-09-19 18:14:09,Zahra Wulandari,0812-0658-8350,2,0,
+9,Waringin Jaya (dummy),2026-10-11 11:47:31,Indah Utami,+6288110659088,2,1,1981-03-16
+10,Susukan (dummy),2026-10-13 09:43:50,Zahra Azzahra, 083811888381,5,1,1890-01-01
+11,Waringin Jaya (dummy),2026-10-29 15:18:21,Eka Oktaviani,+6288193107201,2,2,1992-01-08
+12,Citayam (dummy),2026-10-27 16:49:26,Hana Ananda,0896-4954-5510,7,3,1996-02-17
+13,Rawa Panjang (dummy),2026-10-26 18:21:23,Hana Oktaviani,+6288110767352,2,2,2002-10-01
+14,"Kemang, Bogor (dummy)",2026-10-28 18:41:55,Khadijah Ananda,088161072923,2,1,1993-07-09
+15,Susukan (dummy),2026-10-26 09:11:22,maya rahmawati, 081273227143,5,1,20-05-2009
+16,Waringin Jaya (dummy),2026-10-20 10:46:27,Amelia Handayani,0896-3860-6860,6,2,1999-02-02
+17,Waringin Jaya (dummy),2026-08-14 20:43:47,RINA PERMATA, 081255071338,2,0,2005-04-18
+18,Bojonggede (dummy),2026-10-24 16:16:04,Mega Handayani,0881-9736-6321,11,2,1991-10-14
+19,Susukan (dummy),2026-10-17 10:29:39,Yulia Rahmawati,0881-4572-6878,3,2,
+20,Cilebut (dummy),2026-10-30 09:55:46,Mega Syahputri, 088174964793,4,2,1999-09-16
+21,Bojonggede (dummy),2026-10-13 16:05:32,Lestari Ananda,081201740596,7,1,1985-03-10
+22,Pabuaran (dummy),2026-10-24 14:15:53,Lestari Kusuma,0881-9600-7952,4,1,2007-03-13
+23,Pabuaran (dummy),2026-10-30 11:17:00,Laila Wulandari,+6289682704459,6,2,
+24,Cilebut (dummy),2026-09-12 15:03:42,PUTRI KUSUMA,0881-6684-7809,4,0,2002-02-06
+25,Waringin Jaya (dummy),2026-10-16 09:27:16,Tia Kusuma,083885676960,2,1,17-09-2005
+26,Susukan (dummy),2026-10-04 11:58:49,Indah Wulandari, 081225667513,1,1,2006-06-16
+27,Rawa Panjang (dummy),2026-09-22 19:59:04,Eka Pratiwi,0838-5248-2891,7,10,
+28,Rawa Panjang (dummy),2026-08-02 20:55:35,Ratna Handayani,+6288197361433,1,0,
+29,Waringin Jaya (dummy),2026-08-30 10:31:49,Eka Kusuma,6285783577476,7,0,1990-03-05
+30,Bojonggede (dummy),2026-09-01 10:55:39,Siti Pratiwi,+6283816398660,1,0,
+31,Bojonggede (dummy),2026-10-28 12:59:37,Zahra Permata, 081282759064,5,2,1978-09-15
+32,"Kemang, Bogor (dummy)",2026-10-21 11:05:52,annisa ananda,6281253611000,6,9,2007-07-25
+33,Citayam (dummy),2026-10-22 15:16:02,Dewi Syahputri,6285731699389,3,2,1994-11-20
+34,Pabuaran (dummy),2026-10-24 18:13:55,Ratna Maharani,0838-5006-6556,2,1,1997-02-16
+35,Waringin Jaya (dummy),2026-10-31 17:40:53,Dina Utami, 081238737622,3,2,1996-03-26
+36,Bojonggede (dummy),2026-10-18 10:33:00,Annisa Rahmawati,081227159052,2,1,
+37,"Kemang, Bogor (dummy)",2026-10-05 11:06:41,Nabila Maharani,6281281571415,2,1,2002-08-14
+38,Rawa Panjang (dummy),2026-10-20 11:48:52,Rahma Kusuma, 085706237947,3,1,1991-02-27
+39,Pabuaran (dummy),2026-10-14 11:57:41,yulia wulandari, 083836318333,4,1,
+40,Waringin Jaya (dummy),2026-10-24 15:28:54,Siti Wulandari,+6288187106117,3,3,1997-03-11
+41,Citayam (dummy),2026-10-18 16:27:59,Rizka Utami, 083873724180,3,1,
+42,"Kemang, Bogor (dummy)",2026-10-30 11:33:24,Zahra Ananda,088194246996,6,3,
+43,Bojonggede (dummy),2026-10-27 11:52:50,Nabila Handayani, 081292069087,4,1,01-05-1995
+44,Citayam (dummy),2026-10-08 12:18:56,  Wulan Pratiwi  ,6289673868959,5,1,
+45,Cilebut (dummy),2026-08-09 13:24:30,Indah Oktaviani,+6283835902072,2,0,1985-07-16
+46,Waringin Jaya (dummy),2026-10-04 12:41:01,Nabila Utami, 085710729833,1,1,1999-09-18
+47,"Kemang, Bogor (dummy)",2026-10-05 17:18:37,Rizka Ananda,088183588763,5,1,1991-08-25
+48,Rawa Panjang (dummy),2026-10-31 11:15:28,Intan Syahputri, 089625953711,3,1,
+49,"Kemang, Bogor (dummy)",2026-10-11 11:29:47,Nadia Permata,+6289637801579,5,2,1999-06-16
+50,Cilebut (dummy),2026-10-31 10:15:15,Nabila Wulandari,0896-4127-6352,3,1,
+51,Pabuaran (dummy),2026-10-29 20:13:48,Khadijah Syahputri,0857-5511-8415,6,1,
+52,Citayam (dummy),2026-10-14 11:59:12,Salsa Pratiwi,089647189814,5,1,2006-04-26
+53,Susukan (dummy),2026-10-26 15:54:39,Nadia Oktaviani,085739888401,6,2,
+54,Cilebut (dummy),2026-10-25 09:16:49,Aisyah Utami,0857-2357-2541,2,1,1986-05-22
+55,Citayam (dummy),2026-10-17 17:12:44,Maya Oktaviani,0857-2846-3128,5,3,
+56,Bojonggede (dummy),2026-10-17 18:54:18,Dewi Azzahra,083885638565,6,2,1985-05-08
+57,Pabuaran (dummy),2026-10-14 19:37:24,Nur Maharani,+6281259564214,10,13,
+58,Susukan (dummy),2026-08-31 16:12:27,Nadia Syahputri,+6283851939814,3,0,
+59,Bojonggede (dummy),2026-10-31 09:16:29,Lestari Handayani,083818337600,3,2,01-06-2005
+60,Cilebut (dummy),2026-10-04 19:15:49,Dina Utami,6289601443957,5,1,2004-09-24
+61,"Kemang, Bogor (dummy)",2026-08-01 16:55:00,Wulan Ananda,+6288112227006,1,0,1980-12-05
+62,Rawa Panjang (dummy),2026-07-31 12:46:08,Dewi Ananda, 085719063793,2,0,
+63,Waringin Jaya (dummy),2026-09-12 12:25:04,Rizka Lestari,6285767443792,2,0,
+64,Waringin Jaya (dummy),2026-09-13 15:58:31,Nabila Syahputri,6281227320352,7,10,1999-06-12
+65,Waringin Jaya (dummy),2026-10-22 18:46:17,RINA FAUZIAH,081274324656,2,1,2005-05-12
+66,Waringin Jaya (dummy),2026-10-14 16:22:55,Dina Ananda,6288132978689,8,2,1985-07-26
+67,Rawa Panjang (dummy),2026-10-23 20:17:27,Lestari Ananda,+6283838599999,2,1,1981-08-14
+68,Pabuaran (dummy),2026-09-30 10:56:09,Dina Syahputri,089669995311,1,0,2000-02-03
+69,Rawa Panjang (dummy),2026-10-24 12:31:58,Zahra Permata,+6289669631809,4,2,1988-07-07
+70,Waringin Jaya (dummy),2026-09-12 15:00:48,Zahra Wulandari, 088116820688,7,0,1996-09-01
+71,Pabuaran (dummy),2026-10-24 09:50:35,lestari permata,088141185789,7,2,1998-05-23
+72,Bojonggede (dummy),2026-10-30 15:15:03,Zahra Oktaviani,0857-2369-8187,8,2,05-11-2008
+73,Rawa Panjang (dummy),2026-10-26 12:16:09,Ratna Pratiwi, 083889050139,3,2,1981-10-27
+74,Cilebut (dummy),2026-10-19 15:14:27,dina ananda,081265020948,3,1,16-11-1986
+75,Bojonggede (dummy),2026-10-21 17:49:15,Indah Syahputri,6285709567245,4,2,1989-01-16
+76,Rawa Panjang (dummy),2026-10-09 17:49:48,Intan Wulandari,0838-7555-3082,1,1,11-01-1997
+77,Waringin Jaya (dummy),2026-10-29 15:12:21,Laila Permata, 081232604364,2,1,
+78,Pabuaran (dummy),2026-10-23 12:38:57,Mega Permata,083826757451,3,2,1981-07-22
+79,Rawa Panjang (dummy),2026-10-25 15:49:48,Aisyah Rahmawati,+6288152831102,4,2,1980-10-27
+80,"Kemang, Bogor (dummy)",2026-10-21 11:43:14,Dewi Fauziah,0881-2402-8297,7,1,1984-11-27
+81,Waringin Jaya (dummy),2026-10-23 17:32:30,Rizka Utami,083803034737,5,1,
+82,Pabuaran (dummy),2026-08-11 20:44:50,Yulia Oktaviani,6288157350078,3,0,1979-07-09
+83,Susukan (dummy),2026-09-17 18:14:00,Nadia Syahputri,081206190181,4,0,1985-06-15
+84,Pabuaran (dummy),2026-08-13 19:07:00,salsa kusuma,+6281219038917,1,0,1982-02-26
+85,"Kemang, Bogor (dummy)",2026-10-21 09:00:20,Tia Lestari,085792563338,6,2,
+86,Bojonggede (dummy),2026-08-28 20:58:05,Putri Maharani,6289606577240,2,0,
+87,Susukan (dummy),2026-09-23 16:40:02,Salsa Ananda,+6281244873953,4,0,1980-03-07
+88,Citayam (dummy),2026-10-11 14:13:55,Nadia Oktaviani,085764980246,3,1,26-02-1982
+89,Pabuaran (dummy),2026-10-31 18:40:10,  Mega Ananda  ,6283868169166,7,2,1980-04-21
+90,Rawa Panjang (dummy),2026-09-28 16:32:05,Indah Wulandari, 085700026867,1,0,
+91,Citayam (dummy),2026-10-29 16:01:06,Zahra Fauziah,089632568598,5,2,
+92,Waringin Jaya (dummy),2026-10-23 10:27:21,Tia Rahmawati,0881-9628-6720,4,7,
+93,Rawa Panjang (dummy),2026-10-04 15:52:26,Mega Permata,6285794508202,4,1,2001-06-25
+94,Waringin Jaya (dummy),2026-10-30 12:12:45,Sari Ananda,083814631218,4,3,08-06-1978
+95,Waringin Jaya (dummy),2026-10-27 15:15:45,Tia Oktaviani, 088150447671,8,1,
+96,Waringin Jaya (dummy),2026-10-24 16:29:43,Rina Ananda,+6288104339870,5,1,2002-03-09
+97,Cilebut (dummy),2026-09-24 09:40:50,Dina Maharani, 085720242708,9,0,
+98,Citayam (dummy),2026-10-28 15:36:35,Indah Pratiwi, 088115590689,4,2,
+99,Cilebut (dummy),2026-10-03 12:27:45,putri ananda, 088178083008,3,1,
+100,Pabuaran (dummy),2026-10-22 10:18:29,Tia Safitri, 089636519001,8,2,
+101,Susukan (dummy),2026-10-25 16:43:57,Wulan Azzahra,+6289644709481,7,1,1987-04-21
+102,Citayam (dummy),2026-09-13 15:48:36,EKA ANANDA,0838-3041-4049,3,0,1980-08-11
+103,"Kemang, Bogor (dummy)",2026-08-26 12:58:56,Siti Fauziah,089606561975,2,5,
+104,Bojonggede (dummy),2026-10-14 14:05:15,Putri Syahputri, 083819261406,1,1,2008-06-07
+105,Rawa Panjang (dummy),2026-10-13 16:36:31,Salsa Kusuma,6288184810009,2,1,1990-04-23
+106,"Kemang, Bogor (dummy)",2026-10-22 16:52:55,Rina Lestari,+6285753284420,7,2,
+107,"Kemang, Bogor (dummy)",2026-10-05 17:27:10,Eka Azzahra, 085755808773,1,1,2001-11-23
+108,Susukan (dummy),2026-10-04 16:21:55,Wulan Safitri,0896-4731-3011,2,1,1992-11-20
+109,Cilebut (dummy),2026-09-22 10:05:30,Yulia Syahputri,0857-7932-7533,1,0,
+110,"Kemang, Bogor (dummy)",2026-10-31 20:47:27,  Aisyah Handayani  ,089692416524,5,1,07-05-2008
+111,Pabuaran (dummy),2026-10-20 16:01:24,Aisyah Ananda,+6281209883820,3,1,1980-02-22
+112,Rawa Panjang (dummy),2026-10-26 10:15:16,Khadijah Pratiwi,088114509842,4,2,1999-05-18
+113,Cilebut (dummy),2026-10-25 10:20:40,Tia Azzahra,083864622069,2,1,1996-04-10
+114,Waringin Jaya (dummy),2026-10-15 12:24:48,Siti Utami,0896-8514-4724,8,1,1982-04-26
+115,Waringin Jaya (dummy),2026-08-25 17:56:27,Indah Lestari,0812-4898-3064,3,0,2003-06-23
+116,Susukan (dummy),2026-10-24 13:42:14,  Maya Handayani  , 085790635307,12,15,
+117,"Kemang, Bogor (dummy)",2026-10-18 19:23:12,Amelia Rahmawati,081202755438,3,2,1994-09-04
+118,Cilebut (dummy),2026-10-17 15:18:48,Hana Pratiwi,0881-5840-5761,1,1,2009-02-06
+119,Cilebut (dummy),2026-10-02 17:08:33,Putri Fauziah, 088166006099,5,1,
+120,Cilebut (dummy),2026-10-24 10:08:07,Hana Fauziah,+6283828241272,7,2,1985-10-05
+121,Cilebut (dummy),2026-10-13 16:30:25,Rahma Safitri,+6288122234093,5,1,05-05-1992
+122,Bojonggede (dummy),2026-10-19 18:32:12,  Aisyah Kusuma  ,+6285740402816,19,1,2001-01-02
+123,Bojonggede (dummy),2026-10-26 11:49:00,Lestari Utami,+6281277069386,10,2,1980-01-25
+124,Pabuaran (dummy),2026-10-28 10:10:00,Khadijah Oktaviani, 081288294408,5,2,19-04-1984
+125,Pabuaran (dummy),2026-07-24 16:20:08,Tia Azzahra,+6283807920582,2,0,1981-03-26
+126,Cilebut (dummy),2026-10-23 10:24:24,Salsa Maharani, 085762344610,4,3,2008-12-07
+127,Cilebut (dummy),2026-10-21 09:32:44,Eka Safitri,6283823737207,5,1,1991-07-09
+128,Pabuaran (dummy),2026-10-23 17:23:47,Zahra Lestari,0881-4265-4889,2,1,01-03-1980
+129,Waringin Jaya (dummy),2026-10-05 11:13:39,Salsa Utami,6283831424293,4,1,
+130,Cilebut (dummy),2026-10-19 17:59:22,Dewi Utami,+6281252273480,9,1,17-03-1979
+131,Rawa Panjang (dummy),2026-09-28 09:59:35,  Rizka Maharani  ,0896-1212-0761,13,0,2007-12-02
+132,Cilebut (dummy),2026-10-29 10:18:44,Nadia Permata,089670168007,7,2,1981-03-09
+133,Cilebut (dummy),2026-10-31 10:54:03,Siti Wulandari,083881660300,5,2,02-06-1980
+134,Bojonggede (dummy),2026-09-14 11:07:31,Lestari Safitri,6283826509709,2,0,17-02-2009
+135,Cilebut (dummy),2026-10-16 16:49:18,Tia Safitri,085792446773,5,1,26-07-2007
+136,Cilebut (dummy),2026-10-30 13:53:29,Indah Oktaviani,+6283835204372,6,3,
+137,Susukan (dummy),2026-10-25 18:26:15,TIA UTAMI, 081296769698,5,2,27-08-1988
+138,Rawa Panjang (dummy),2026-10-25 13:20:59,ANNISA PRATIWI, 081279017603,3,2,2006-12-12
+139,Bojonggede (dummy),2026-10-31 10:02:08,Wulan Wulandari,+6285763882544,10,2,1988-11-16
+140,Pabuaran (dummy),2026-09-30 10:18:42,Indah Safitri,0896-6147-2806,4,0,
+141,"Kemang, Bogor (dummy)",2026-10-17 11:12:31,Nadia Oktaviani,+6288167613324,4,2,1983-07-21
+142,Waringin Jaya (dummy),2026-10-14 14:41:49,Laila Wulandari,6283837104299,4,1,1997-08-02
+143,Citayam (dummy),2026-10-18 20:11:35,Aisyah Handayani,+6288151876468,8,1,1988-08-20
+144,Rawa Panjang (dummy),2026-10-11 11:11:57,Intan Syahputri,0881-1037-4947,1,1,1997-06-23
+145,Susukan (dummy),2026-10-28 13:38:34,Siti Rahmawati, 081263798856,2,1,1982-04-12
+146,Cilebut (dummy),2026-10-25 14:52:32,Mega Kusuma,083862874956,5,2,2009-02-16
+147,Waringin Jaya (dummy),2026-10-24 17:35:54,Ratna Kusuma,+6285733994023,9,3,
+148,Cilebut (dummy),2026-10-13 10:13:06,Tia Oktaviani,085769165085,3,2,16-01-1993
+149,Bojonggede (dummy),2026-10-26 09:39:51,Aisyah Rahmawati,0881-2909-1342,8,3,1982-10-03
+150,Rawa Panjang (dummy),2026-10-25 09:58:56,Nadia Ananda,088132121123,4,2,
+151,Bojonggede (dummy),2026-10-03 15:59:31,Sari Fauziah,0838-9765-6278,1,4,2005-03-07
+152,Bojonggede (dummy),2026-09-29 12:58:21,Annisa Ananda,0881-5491-6640,4,7,1987-05-27
+153,Citayam (dummy),2026-08-27 10:06:49,Sari Syahputri, 088110475366,1,4,
+154,Waringin Jaya (dummy),2026-10-31 14:03:00,Rina Ananda,6285754693089,2,1,25-08-2009
+155,Pabuaran (dummy),2026-10-16 19:28:47,Yulia Utami, 089696595142,7,2,
+156,Waringin Jaya (dummy),2026-10-24 14:33:13,Amelia Oktaviani,6285711198222,3,2,2008-12-17
+157,Bojonggede (dummy),2026-10-11 11:58:57,Fitri Safitri,081225688520,4,1,1980-05-03
+158,Cilebut (dummy),2026-10-31 11:16:19,Khadijah Pratiwi, 083823266452,5,2,
+159,"Kemang, Bogor (dummy)",2026-10-31 16:19:17,Laila Wulandari,089623449046,5,2,1996-08-11
+160,Citayam (dummy),2026-10-18 16:38:24,Amelia Kusuma,6289608419733,2,2,1992-12-05
+161,Susukan (dummy),2026-10-25 09:03:43,Yulia Utami,+6288102052133,2,5,2007-06-24
+162,Susukan (dummy),2026-09-09 13:56:49,Maya Fauziah,083888746932,2,0,2007-01-11
+163,"Kemang, Bogor (dummy)",2026-10-14 15:00:01,Dina Handayani,0857-2215-2867,4,1,
+164,Cilebut (dummy),2026-10-13 18:38:38,Zahra Wulandari,+6283832611344,3,1,1985-06-19
+165,"Kemang, Bogor (dummy)",2026-10-17 10:28:58,Nur Lestari,6281291918783,2,1,
+166,"Kemang, Bogor (dummy)",2026-10-24 11:05:39,Ratna Syahputri, 085769358067,3,2,2009-09-16
+167,Rawa Panjang (dummy),2026-10-17 13:16:33,Fitri Rahmawati, 088101944420,10,13,1986-01-20
+168,"Kemang, Bogor (dummy)",2026-10-27 09:38:48,Ratna Pratiwi, 083839720662,1,1,1985-12-14
+169,Waringin Jaya (dummy),2026-10-04 20:11:18,Tia Azzahra,+6285755388114,2,1,
+170,Cilebut (dummy),2026-10-13 13:17:01,Nur Ananda,6285755414589,7,2,
+171,Susukan (dummy),2026-10-24 10:04:15,  Nabila Oktaviani  , 081238053231,6,1,1985-05-10
+172,Susukan (dummy),2026-09-14 09:40:05,Ratna Lestari,081248074754,5,0,2003-05-13
+173,Rawa Panjang (dummy),2026-10-12 11:43:31,Salsa Maharani,083820654500,4,7,2004-03-21
+174,Waringin Jaya (dummy),2026-10-01 18:06:18,Lestari Syahputri,6281283366152,2,1,1985-11-10
+175,"Kemang, Bogor (dummy)",2026-09-17 09:46:16,Aisyah Safitri,+6288142673346,10,0,1978-06-05
+176,Pabuaran (dummy),2026-10-01 20:06:01,Ratna Pratiwi,0812-2364-5174,1,1,1992-11-11
+177,Rawa Panjang (dummy),2026-08-30 13:45:25,Laila Oktaviani, 088109375638,1,0,1997-05-26
+178,Rawa Panjang (dummy),2026-10-11 15:44:03,Rizka Pratiwi,088190971716,1,1,
+179,Citayam (dummy),2026-10-11 13:51:51,RIZKA SAFITRI,+6285729309099,3,1,1984-06-18
+180,"Kemang, Bogor (dummy)",2026-10-25 17:09:41,Fitri Fauziah,0838-1419-2484,5,2,2005-03-06
+181,"Kemang, Bogor (dummy)",2026-10-10 16:31:01,Nabila Safitri,+6285788443164,1,1,1987-06-12
+182,Citayam (dummy),2026-08-20 11:46:11,Intan Permata, 083872499861,3,0,1982-10-16
+183,Citayam (dummy),2026-10-05 13:12:13,Wulan Pratiwi, 083853285000,1,1,1995-01-16
+184,Waringin Jaya (dummy),2026-10-25 14:55:06,Wulan Azzahra,0857-5139-2431,1,1,
+185,Cilebut (dummy),2026-10-11 11:31:08,Siti Wulandari,085772716572,3,6,
+186,Citayam (dummy),2026-10-18 15:00:39,Annisa Safitri,081266799662,4,1,
+187,Cilebut (dummy),2026-10-30 10:28:36,Rahma Safitri,+6288101820402,6,2,
+188,"Kemang, Bogor (dummy)",2026-08-07 19:52:00,Putri Ananda,089620076567,1,0,1993-10-06
+189,Susukan (dummy),2026-07-16 19:39:08,Salsa Oktaviani, 081293824664,1,0,2000-12-03
+190,"Kemang, Bogor (dummy)",2026-09-07 12:30:12,Mega Wulandari, 081252785937,2,0,2006-02-11
+191,Susukan (dummy),2026-10-31 15:04:53,Annisa Ananda,6289648958238,5,8,1979-10-12
+192,Bojonggede (dummy),2026-09-30 11:30:53,Fitri Kusuma,+6288167712959,4,0,16-07-1993
+193,Cilebut (dummy),2026-10-11 11:35:47,Nadia Ananda,0838-0364-8475,2,1,
+194,Pabuaran (dummy),2026-10-24 15:21:39,Yulia Handayani,6288182713906,3,2,
+195,Pabuaran (dummy),2026-10-08 17:05:34,Nadia Oktaviani,081229469368,2,1,
+196,Waringin Jaya (dummy),2026-08-02 13:14:14,Nadia Oktaviani,0881-6249-0334,2,0,1982-08-19
+197,Susukan (dummy),2026-08-27 17:54:58,putri azzahra, 089616134413,1,0,
+198,Bojonggede (dummy),2026-10-11 15:43:01,Rina Azzahra,6289660857593,2,1,1983-12-13
+199,Rawa Panjang (dummy),2026-10-31 15:11:27,Laila Lestari,+6281203705377,5,2,1997-05-16
+200,Rawa Panjang (dummy),2026-07-23 10:25:16,Aisyah Handayani,0838-1441-0124,2,5,
+201,Pabuaran (dummy),2026-10-23 16:34:56,Rizka Ananda,083844841593,6,2,
+202,Waringin Jaya (dummy),2026-10-10 16:59:29,Ratna Kusuma,0857-0363-5600,3,1,1982-01-27
+203,Rawa Panjang (dummy),2026-10-31 17:23:37,Wulan Pratiwi, 088167387310,3,2,
+204,Cilebut (dummy),2026-10-23 16:08:15,Indah Azzahra,089627663701,4,2,27-08-1992
+205,Citayam (dummy),2026-10-13 12:14:00,  Nabila Azzahra  ,083845631086,3,1,2008-12-12
+206,Cilebut (dummy),2026-10-17 10:09:46,lestari safitri,+6288125986314,5,1,1991-08-27
+207,"Kemang, Bogor (dummy)",2026-10-25 14:10:47,Aisyah Kusuma,6281222645400,2,1,1978-05-10
+208,Waringin Jaya (dummy),2026-10-19 12:17:40,Nabila Safitri,0812-3988-9884,4,7,2007-02-07
+209,Rawa Panjang (dummy),2026-10-22 17:28:30,Rahma Pratiwi,081213275927,3,1,
+210,Susukan (dummy),2026-10-30 17:23:08,  Lestari Utami  ,0896-1068-8440,4,1,1992-06-01
+211,Bojonggede (dummy),2026-10-17 15:31:33,Indah Pratiwi,6288102999457,5,1,
+212,Waringin Jaya (dummy),2026-09-12 11:38:30,Laila Handayani,0881-6430-2612,2,0,2006-12-19
+213,Pabuaran (dummy),2026-10-21 15:36:48,Amelia Maharani,0857-7166-6682,4,7,
+214,Citayam (dummy),2026-10-26 15:23:59,Putri Pratiwi,6285750388691,6,2,2003-10-15
+215,Rawa Panjang (dummy),2026-09-01 14:25:58,Hana Utami,6288117634778,1,0,1996-10-01
+216,Rawa Panjang (dummy),2026-09-16 11:41:08,Eka Lestari,0896-0134-1749,2,5,
+217,Waringin Jaya (dummy),2026-10-25 16:55:37,KHADIJAH PERMATA, 083896861961,2,5,1997-08-26
+218,Citayam (dummy),2026-10-14 12:02:52,Khadijah Permata,0838-5637-8345,2,1,
+219,Pabuaran (dummy),2026-10-16 12:59:42,Lestari Pratiwi,0881-6450-4320,2,1,2007-03-05
+220,Pabuaran (dummy),2026-10-27 10:01:05,Dewi Handayani,6288177789178,5,1,
+221,Bojonggede (dummy),2026-10-26 10:42:12,Indah Permata,6289652308304,4,1,1998-05-09
+222,Citayam (dummy),2026-10-07 16:23:01,Rina Wulandari,+6289668154062,2,1,
+223,Bojonggede (dummy),2026-10-22 09:40:22,Fitri Handayani,088127746691,2,2,
+224,Citayam (dummy),2026-10-12 16:55:38,Lestari Rahmawati, 085705336043,2,1,
+225,Rawa Panjang (dummy),2026-10-04 15:17:45,Hana Kusuma, 085785950344,4,1,2003-11-08
+226,Citayam (dummy),2026-10-30 18:40:34,eka oktaviani,089603243766,2,2,1982-05-18
+227,Susukan (dummy),2026-10-19 10:25:36,Fitri Fauziah,+6285764313247,5,2,2002-10-13
+228,Rawa Panjang (dummy),2026-10-25 11:42:36,Ratna Handayani,+6288192369141,7,1,1991-09-20
+229,Rawa Panjang (dummy),2026-09-25 12:59:10,Nadia Kusuma,6288138464159,1,0,2007-09-23
+230,Bojonggede (dummy),2026-10-12 17:55:17,Putri Utami,0896-8815-0352,1,1,1993-08-07
+231,Cilebut (dummy),2026-10-19 09:06:00,Mega Handayani,+6283893663207,5,2,
+232,Waringin Jaya (dummy),2026-10-12 19:14:22,Annisa Syahputri,6289629471092,2,1,1991-11-19
+233,Cilebut (dummy),2026-08-24 11:49:31,Sari Safitri,+6285701856283,2,0,1985-10-12
+234,Bojonggede (dummy),2026-09-05 10:50:21,Putri Permata,085700761675,1,0,1998-08-05
+235,Citayam (dummy),2026-10-16 15:22:32,  Siti Rahmawati  ,+6289661871999,7,1,
+236,Susukan (dummy),2026-10-29 18:51:11,Wulan Azzahra,0838-3958-8701,8,11,1981-08-21
+237,Citayam (dummy),2026-08-12 10:32:30,Rizka Syahputri,+6285779121369,1,0,2008-07-08
+238,Cilebut (dummy),2026-10-28 10:09:04,Hana Permata, 089629437921,4,2,
+239,Pabuaran (dummy),2026-09-11 17:55:03,Wulan Rahmawati,6288132202680,1,0,1982-06-05
+240,Bojonggede (dummy),2026-09-23 17:20:04,Nur Handayani, 088105747317,5,8,1980-07-19
+241,Bojonggede (dummy),2026-10-31 09:29:20,Maya Rahmawati,0812-8683-6248,2,1,2006-06-13
+242,Citayam (dummy),2026-10-27 18:31:06,Annisa Handayani,+6288146995129,8,2,1995-07-09
+243,Citayam (dummy),2026-09-06 15:21:15,Rina Fauziah, 088199195457,1,0,2008-10-06
+244,Waringin Jaya (dummy),2026-10-31 10:40:36,Zahra Utami, 089664183217,2,1,2008-11-18
+245,Cilebut (dummy),2026-10-21 12:11:49,Tia Azzahra,6288161726451,3,1,2002-09-18
+246,Pabuaran (dummy),2026-09-29 17:32:55,Rahma Kusuma, 085722474748,2,0,1995-05-03
+247,Rawa Panjang (dummy),2026-09-30 15:41:09,Hana Ananda, 083809127761,7,0,2005-05-27
+248,"Kemang, Bogor (dummy)",2026-10-19 13:16:22,Amelia Fauziah,0881-1660-3088,4,2,2007-05-22
+249,Waringin Jaya (dummy),2026-10-15 16:10:20,Ratna Maharani,6285717027783,6,1,1991-06-20
+250,Rawa Panjang (dummy),2026-10-10 17:43:52,Amelia Rahmawati,6288155374143,6,9,2007-07-23
+251,"Kemang, Bogor (dummy)",2026-10-04 17:07:59,Tia Wulandari,0857-8396-4296,4,1,
+252,Pabuaran (dummy),2026-10-22 10:18:29,Tiaa Safitri, 089636519001,0,0,
+253,Bojonggede (dummy),2026-10-26 11:49:00,Lestaari Utami,+6281277069386,0,0,1980-01-25
+254,Rawa Panjang (dummy),2026-08-02 20:55:35,Raatna Handayani,+6288197361433,0,0,

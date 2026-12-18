@@ -1,0 +1,8 @@
+id,active,name,phone_number,role
+1,True,Eli,081200000001,Stylist
+2,TRUE,Ningsih,081200000002,Stylist
+3,1,Dhiza,081200000003,Stylist
+4,True,Prapti,081200000004,All
+5,True,Yuni,081200000005,Stylist
+6,False,Siti (dummy),081200000006,Stylist
+7,t,Tika (dummy),081200000007,Stylist

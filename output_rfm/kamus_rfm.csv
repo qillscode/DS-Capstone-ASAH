@@ -1,0 +1,15 @@
+file,kolom,tipe,deskripsi
+segmentasi_rfm,customer_id,int,ID member (customer_id > 1)
+segmentasi_rfm,customer_name,string,Nama member (sintetis; samarkan pada laporan publik)
+segmentasi_rfm,first_visit / last_visit,date,Kunjungan pertama / terakhir dalam periode non-legacy
+segmentasi_rfm,recency_days,int,Hari sejak kunjungan terakhir sampai tanggal acuan
+segmentasi_rfm,frequency,int,"Jumlah kunjungan (member, tanggal unik)"
+segmentasi_rfm,monetary,float (Rp),Total belanja member pada periode
+segmentasi_rfm,avg_spend_per_visit,float (Rp),monetary / frequency
+segmentasi_rfm,median_gap_days,float,Median jarak antar kunjungan (kosong jika 1 kunjungan)
+segmentasi_rfm,hari_favorit,string,Hari kunjungan paling sering
+segmentasi_rfm,porsi_kunjungan_weekend,float 0-1,Porsi kunjungan Sabtu/Minggu
+segmentasi_rfm,kategori_favorit,string,Kategori layanan dengan item terbanyak
+segmentasi_rfm,R_score / F_score / M_score,int 1-5,Skor persentil rank (5 = terbaik)
+segmentasi_rfm,RFM_score,string,"Gabungan skor, mis. '545'"
+segmentasi_rfm,segmen,string,Champions / Loyal / Potensial / At Risk / Tidak Aktif (aturan di notebook)

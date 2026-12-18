@@ -1,0 +1,13 @@
+file,kolom,tipe,deskripsi
+simulasi_promo_per_member,customer_id,int,ID member
+simulasi_promo_per_member,birth_date,date,Tanggal lahir
+simulasi_promo_per_member,window_start / window_end,date,Awal/akhir masa berlaku promo 2026
+simulasi_promo_per_member,jendela_teramati_penuh,bool,Masa promo seluruhnya dalam periode data dan setelah kunjungan pertama; hanya ini yang masuk ringkasan
+simulasi_promo_per_member,n_trx_dalam_jendela,int,Jumlah transaksi dalam masa promo
+simulasi_promo_per_member,berkunjung_dalam_jendela,bool,Ada transaksi dalam masa promo
+simulasi_promo_per_member,tanggal_pakai_voucher / nilai_transaksi,date / Rp,Transaksi pertama dalam masa promo (anggap memakai voucher) dan nilainya
+simulasi_promo_per_member,diskon_rp,Rp,20% x nilai transaksi tsb
+ringkasan_simulasi_promo,kunjungan_tambahan_impas(_per_member),float,Kunjungan tambahan (total / per member) agar omzet tambahan setelah diskon = total biaya diskon
+skenario_breakeven,kunjungan_tambahan_per_member,float,Skenario kunjungan tambahan per member akibat promo
+skenario_breakeven,selisih,Rp,Omzet tambahan bersih - biaya diskon
+beban_promo_bulanan,perkiraan_biaya_diskon_rp,Rp,member lahir bulan itu x p_kunjungan x tiket rata-rata x 20%

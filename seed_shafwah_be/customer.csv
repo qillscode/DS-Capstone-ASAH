@@ -1,0 +1,252 @@
+id,name,phone_number,address,birth_date,last_visit_date,total_visit_count,visit_count
+1,Pelanggan Umum / Non Member,,-,,2026-10-31 20:50:17,2262,263
+2,Rina Kusuma,88129051577.0,Citayam (dummy),2005-10-13,2026-09-23 14:38:57,3,0
+3,Nadia Pratiwi,83818349580.0,Pabuaran (dummy),1985-06-10,2026-10-15 17:02:24,6,1
+4,Ratna Azzahra,85789185073.0,Pabuaran (dummy),1989-01-15,2026-09-17 16:07:59,2,0
+5,Rina Syahputri,83828253353.0,Rawa Panjang (dummy),,2026-10-28 19:53:29,7,3
+6,Maya Syahputri,89656568114.0,Susukan (dummy),,2026-10-28 10:36:45,2,1
+7,Amelia Utami,89678481668.0,Susukan (dummy),1995-11-24,2026-10-10 09:00:24,4,1
+8,Zahra Wulandari,81206588350.0,Bojonggede (dummy),,2026-09-19 18:14:09,2,0
+9,Indah Utami,88110659088.0,Waringin Jaya (dummy),1981-03-16,2026-10-11 11:47:31,2,1
+10,Zahra Azzahra,83811888381.0,Susukan (dummy),,2026-10-13 09:43:50,5,1
+11,Eka Oktaviani,88193107201.0,Waringin Jaya (dummy),1992-01-08,2026-10-29 15:18:21,2,2
+12,Hana Ananda,89649545510.0,Citayam (dummy),1996-02-17,2026-10-27 16:49:26,7,3
+13,Hana Oktaviani,88110767352.0,Rawa Panjang (dummy),2002-10-01,2026-10-26 18:21:23,2,2
+14,Khadijah Ananda,88161072923.0,"Kemang, Bogor (dummy)",1993-07-09,2026-10-28 18:41:55,2,1
+15,Maya Rahmawati,81273227143.0,Susukan (dummy),2009-05-20,2026-10-26 09:11:22,5,1
+16,Amelia Handayani,89638606860.0,Waringin Jaya (dummy),1999-02-02,2026-10-20 10:46:27,6,2
+17,Rina Permata,81255071338.0,Waringin Jaya (dummy),2005-04-18,2026-08-14 20:43:47,2,0
+18,Mega Handayani,88197366321.0,Bojonggede (dummy),1991-10-14,2026-10-24 16:16:04,11,2
+19,Yulia Rahmawati,88145726878.0,Susukan (dummy),,2026-10-17 10:29:39,3,2
+20,Mega Syahputri,88174964793.0,Cilebut (dummy),1999-09-16,2026-10-30 09:55:46,4,2
+21,Lestari Ananda,81201740596.0,Bojonggede (dummy),1985-03-10,2026-10-13 16:05:32,7,1
+22,Lestari Kusuma,88196007952.0,Pabuaran (dummy),2007-03-13,2026-10-24 14:15:53,4,1
+23,Laila Wulandari,89682704459.0,Pabuaran (dummy),,2026-10-30 11:17:00,6,2
+24,Putri Kusuma,88166847809.0,Cilebut (dummy),2002-02-06,2026-09-12 15:03:42,4,0
+25,Tia Kusuma,83885676960.0,Waringin Jaya (dummy),2005-09-17,2026-10-16 09:27:16,2,1
+26,Indah Wulandari,81225667513.0,Susukan (dummy),2006-06-16,2026-10-04 11:58:49,1,1
+27,Eka Pratiwi,83852482891.0,Rawa Panjang (dummy),,2026-09-22 19:59:04,7,0
+28,Ratna Handayani,88197361433.0,Rawa Panjang (dummy),,2026-08-02 20:55:35,1,0
+29,Eka Kusuma,85783577476.0,Waringin Jaya (dummy),1990-03-05,2026-08-30 10:31:49,7,0
+30,Siti Pratiwi,83816398660.0,Bojonggede (dummy),,2026-09-01 10:55:39,1,0
+31,Zahra Permata,81282759064.0,Bojonggede (dummy),1978-09-15,2026-10-28 12:59:37,5,2
+32,Annisa Ananda,81253611000.0,"Kemang, Bogor (dummy)",2007-07-25,2026-10-21 11:05:52,6,2
+33,Dewi Syahputri,85731699389.0,Citayam (dummy),1994-11-20,2026-10-22 15:16:02,3,2
+34,Ratna Maharani,83850066556.0,Pabuaran (dummy),1997-02-16,2026-10-24 18:13:55,2,1
+35,Dina Utami,81238737622.0,Waringin Jaya (dummy),1996-03-26,2026-10-31 17:40:53,3,2
+36,Annisa Rahmawati,81227159052.0,Bojonggede (dummy),,2026-10-18 10:33:00,2,1
+37,Nabila Maharani,81281571415.0,"Kemang, Bogor (dummy)",2002-08-14,2026-10-05 11:06:41,2,1
+38,Rahma Kusuma,85706237947.0,Rawa Panjang (dummy),1991-02-27,2026-10-20 11:48:52,3,1
+39,Yulia Wulandari,83836318333.0,Pabuaran (dummy),,2026-10-14 11:57:41,4,1
+40,Siti Wulandari,88187106117.0,Waringin Jaya (dummy),1997-03-11,2026-10-24 15:28:54,3,3
+41,Rizka Utami,83873724180.0,Citayam (dummy),,2026-10-18 16:27:59,3,1
+42,Zahra Ananda,88194246996.0,"Kemang, Bogor (dummy)",,2026-10-30 11:33:24,6,3
+43,Nabila Handayani,81292069087.0,Bojonggede (dummy),1995-05-01,2026-10-27 11:52:50,4,1
+44,Wulan Pratiwi,89673868959.0,Citayam (dummy),,2026-10-08 12:18:56,5,1
+45,Indah Oktaviani,83835902072.0,Cilebut (dummy),1985-07-16,2026-08-09 13:24:30,2,0
+46,Nabila Utami,85710729833.0,Waringin Jaya (dummy),1999-09-18,2026-10-04 12:41:01,1,1
+47,Rizka Ananda,88183588763.0,"Kemang, Bogor (dummy)",1991-08-25,2026-10-05 17:18:37,5,1
+48,Intan Syahputri,89625953711.0,Rawa Panjang (dummy),,2026-10-31 11:15:28,3,1
+49,Nadia Permata,89637801579.0,"Kemang, Bogor (dummy)",1999-06-16,2026-10-11 11:29:47,5,2
+50,Nabila Wulandari,89641276352.0,Cilebut (dummy),,2026-10-31 10:15:15,3,1
+51,Khadijah Syahputri,85755118415.0,Pabuaran (dummy),,2026-10-29 20:13:48,6,1
+52,Salsa Pratiwi,89647189814.0,Citayam (dummy),2006-04-26,2026-10-14 11:59:12,5,1
+53,Nadia Oktaviani,85739888401.0,Susukan (dummy),,2026-10-26 15:54:39,6,2
+54,Aisyah Utami,85723572541.0,Cilebut (dummy),1986-05-22,2026-10-25 09:16:49,2,1
+55,Maya Oktaviani,85728463128.0,Citayam (dummy),,2026-10-17 17:12:44,5,3
+56,Dewi Azzahra,83885638565.0,Bojonggede (dummy),1985-05-08,2026-10-17 18:54:18,6,2
+57,Nur Maharani,81259564214.0,Pabuaran (dummy),,2026-10-14 19:37:24,10,1
+58,Nadia Syahputri,83851939814.0,Susukan (dummy),,2026-08-31 16:12:27,3,0
+59,Lestari Handayani,83818337600.0,Bojonggede (dummy),2005-06-01,2026-10-31 09:16:29,3,2
+60,Dina Utami,89601443957.0,Cilebut (dummy),2004-09-24,2026-10-04 19:15:49,5,1
+61,Wulan Ananda,88112227006.0,"Kemang, Bogor (dummy)",1980-12-05,2026-08-01 16:55:00,1,0
+62,Dewi Ananda,85719063793.0,Rawa Panjang (dummy),,2026-07-31 12:46:08,2,0
+63,Rizka Lestari,85767443792.0,Waringin Jaya (dummy),,2026-09-12 12:25:04,2,0
+64,Nabila Syahputri,81227320352.0,Waringin Jaya (dummy),1999-06-12,2026-09-13 15:58:31,7,0
+65,Rina Fauziah,81274324656.0,Waringin Jaya (dummy),2005-05-12,2026-10-22 18:46:17,2,1
+66,Dina Ananda,88132978689.0,Waringin Jaya (dummy),1985-07-26,2026-10-14 16:22:55,8,2
+67,Lestari Ananda,83838599999.0,Rawa Panjang (dummy),1981-08-14,2026-10-23 20:17:27,2,1
+68,Dina Syahputri,89669995311.0,Pabuaran (dummy),2000-02-03,2026-09-30 10:56:09,1,0
+69,Zahra Permata,89669631809.0,Rawa Panjang (dummy),1988-07-07,2026-10-24 12:31:58,4,2
+70,Zahra Wulandari,88116820688.0,Waringin Jaya (dummy),1996-09-01,2026-09-12 15:00:48,7,0
+71,Lestari Permata,88141185789.0,Pabuaran (dummy),1998-05-23,2026-10-24 09:50:35,7,2
+72,Zahra Oktaviani,85723698187.0,Bojonggede (dummy),2008-11-05,2026-10-30 15:15:03,8,2
+73,Ratna Pratiwi,83889050139.0,Rawa Panjang (dummy),1981-10-27,2026-10-26 12:16:09,3,2
+74,Dina Ananda,81265020948.0,Cilebut (dummy),1986-11-16,2026-10-19 15:14:27,3,1
+75,Indah Syahputri,85709567245.0,Bojonggede (dummy),1989-01-16,2026-10-21 17:49:15,4,2
+76,Intan Wulandari,83875553082.0,Rawa Panjang (dummy),1997-01-11,2026-10-09 17:49:48,1,1
+77,Laila Permata,81232604364.0,Waringin Jaya (dummy),,2026-10-29 15:12:21,2,1
+78,Mega Permata,83826757451.0,Pabuaran (dummy),1981-07-22,2026-10-23 12:38:57,3,2
+79,Aisyah Rahmawati,88152831102.0,Rawa Panjang (dummy),1980-10-27,2026-10-25 15:49:48,4,2
+80,Dewi Fauziah,88124028297.0,"Kemang, Bogor (dummy)",1984-11-27,2026-10-21 11:43:14,7,1
+81,Rizka Utami,83803034737.0,Waringin Jaya (dummy),,2026-10-23 17:32:30,5,1
+82,Yulia Oktaviani,88157350078.0,Pabuaran (dummy),1979-07-09,2026-08-11 20:44:50,3,0
+83,Nadia Syahputri,81206190181.0,Susukan (dummy),1985-06-15,2026-09-17 18:14:00,4,0
+84,Salsa Kusuma,81219038917.0,Pabuaran (dummy),1982-02-26,2026-08-13 19:07:00,1,0
+85,Tia Lestari,85792563338.0,"Kemang, Bogor (dummy)",,2026-10-21 09:00:20,6,2
+86,Putri Maharani,89606577240.0,Bojonggede (dummy),,2026-08-28 20:58:05,2,0
+87,Salsa Ananda,81244873953.0,Susukan (dummy),1980-03-07,2026-09-23 16:40:02,4,0
+88,Nadia Oktaviani,85764980246.0,Citayam (dummy),1982-02-26,2026-10-11 14:13:55,3,1
+89,Mega Ananda,83868169166.0,Pabuaran (dummy),1980-04-21,2026-10-31 18:40:10,7,2
+90,Indah Wulandari,85700026867.0,Rawa Panjang (dummy),,2026-09-28 16:32:05,1,0
+91,Zahra Fauziah,89632568598.0,Citayam (dummy),,2026-10-29 16:01:06,5,2
+92,Tia Rahmawati,88196286720.0,Waringin Jaya (dummy),,2026-10-23 10:27:21,4,3
+93,Mega Permata,85794508202.0,Rawa Panjang (dummy),2001-06-25,2026-10-04 15:52:26,4,1
+94,Sari Ananda,83814631218.0,Waringin Jaya (dummy),1978-06-08,2026-10-30 12:12:45,4,3
+95,Tia Oktaviani,88150447671.0,Waringin Jaya (dummy),,2026-10-27 15:15:45,8,1
+96,Rina Ananda,88104339870.0,Waringin Jaya (dummy),2002-03-09,2026-10-24 16:29:43,5,1
+97,Dina Maharani,85720242708.0,Cilebut (dummy),,2026-09-24 09:40:50,9,0
+98,Indah Pratiwi,88115590689.0,Citayam (dummy),,2026-10-28 15:36:35,4,2
+99,Putri Ananda,88178083008.0,Cilebut (dummy),,2026-10-03 12:27:45,3,1
+100,Tia Safitri,89636519001.0,Pabuaran (dummy),,2026-10-22 10:18:29,8,2
+101,Wulan Azzahra,89644709481.0,Susukan (dummy),1987-04-21,2026-10-25 16:43:57,7,1
+102,Eka Ananda,83830414049.0,Citayam (dummy),1980-08-11,2026-09-13 15:48:36,3,0
+103,Siti Fauziah,89606561975.0,"Kemang, Bogor (dummy)",,2026-08-26 12:58:56,2,0
+104,Putri Syahputri,83819261406.0,Bojonggede (dummy),2008-06-07,2026-10-14 14:05:15,1,1
+105,Salsa Kusuma,88184810009.0,Rawa Panjang (dummy),1990-04-23,2026-10-13 16:36:31,2,1
+106,Rina Lestari,85753284420.0,"Kemang, Bogor (dummy)",,2026-10-22 16:52:55,7,2
+107,Eka Azzahra,85755808773.0,"Kemang, Bogor (dummy)",2001-11-23,2026-10-05 17:27:10,1,1
+108,Wulan Safitri,89647313011.0,Susukan (dummy),1992-11-20,2026-10-04 16:21:55,2,1
+109,Yulia Syahputri,85779327533.0,Cilebut (dummy),,2026-09-22 10:05:30,1,0
+110,Aisyah Handayani,89692416524.0,"Kemang, Bogor (dummy)",2008-05-07,2026-10-31 20:47:27,5,1
+111,Aisyah Ananda,81209883820.0,Pabuaran (dummy),1980-02-22,2026-10-20 16:01:24,3,1
+112,Khadijah Pratiwi,88114509842.0,Rawa Panjang (dummy),1999-05-18,2026-10-26 10:15:16,4,2
+113,Tia Azzahra,83864622069.0,Cilebut (dummy),1996-04-10,2026-10-25 10:20:40,2,1
+114,Siti Utami,89685144724.0,Waringin Jaya (dummy),1982-04-26,2026-10-15 12:24:48,8,1
+115,Indah Lestari,81248983064.0,Waringin Jaya (dummy),2003-06-23,2026-08-25 17:56:27,3,0
+116,Maya Handayani,85790635307.0,Susukan (dummy),,2026-10-24 13:42:14,12,2
+117,Amelia Rahmawati,81202755438.0,"Kemang, Bogor (dummy)",1994-09-04,2026-10-18 19:23:12,3,2
+118,Hana Pratiwi,88158405761.0,Cilebut (dummy),2009-02-06,2026-10-17 15:18:48,1,1
+119,Putri Fauziah,88166006099.0,Cilebut (dummy),,2026-10-02 17:08:33,5,1
+120,Hana Fauziah,83828241272.0,Cilebut (dummy),1985-10-05,2026-10-24 10:08:07,7,2
+121,Rahma Safitri,88122234093.0,Cilebut (dummy),1992-05-05,2026-10-13 16:30:25,5,1
+122,Aisyah Kusuma,85740402816.0,Bojonggede (dummy),2001-01-02,2026-10-19 18:32:12,19,1
+123,Lestari Utami,81277069386.0,Bojonggede (dummy),1980-01-25,2026-10-26 11:49:00,10,2
+124,Khadijah Oktaviani,81288294408.0,Pabuaran (dummy),1984-04-19,2026-10-28 10:10:00,5,2
+125,Tia Azzahra,83807920582.0,Pabuaran (dummy),1981-03-26,2026-07-24 16:20:08,2,0
+126,Salsa Maharani,85762344610.0,Cilebut (dummy),2008-12-07,2026-10-23 10:24:24,4,3
+127,Eka Safitri,83823737207.0,Cilebut (dummy),1991-07-09,2026-10-21 09:32:44,5,1
+128,Zahra Lestari,88142654889.0,Pabuaran (dummy),1980-03-01,2026-10-23 17:23:47,2,1
+129,Salsa Utami,83831424293.0,Waringin Jaya (dummy),,2026-10-05 11:13:39,4,1
+130,Dewi Utami,81252273480.0,Cilebut (dummy),1979-03-17,2026-10-19 17:59:22,9,1
+131,Rizka Maharani,89612120761.0,Rawa Panjang (dummy),2007-12-02,2026-09-28 09:59:35,13,0
+132,Nadia Permata,89670168007.0,Cilebut (dummy),1981-03-09,2026-10-29 10:18:44,7,2
+133,Siti Wulandari,83881660300.0,Cilebut (dummy),1980-06-02,2026-10-31 10:54:03,5,2
+134,Lestari Safitri,83826509709.0,Bojonggede (dummy),2009-02-17,2026-09-14 11:07:31,2,0
+135,Tia Safitri,85792446773.0,Cilebut (dummy),2007-07-26,2026-10-16 16:49:18,5,1
+136,Indah Oktaviani,83835204372.0,Cilebut (dummy),,2026-10-30 13:53:29,6,3
+137,Tia Utami,81296769698.0,Susukan (dummy),1988-08-27,2026-10-25 18:26:15,5,2
+138,Annisa Pratiwi,81279017603.0,Rawa Panjang (dummy),2006-12-12,2026-10-25 13:20:59,3,2
+139,Wulan Wulandari,85763882544.0,Bojonggede (dummy),1988-11-16,2026-10-31 10:02:08,10,2
+140,Indah Safitri,89661472806.0,Pabuaran (dummy),,2026-09-30 10:18:42,4,0
+141,Nadia Oktaviani,88167613324.0,"Kemang, Bogor (dummy)",1983-07-21,2026-10-17 11:12:31,4,2
+142,Laila Wulandari,83837104299.0,Waringin Jaya (dummy),1997-08-02,2026-10-14 14:41:49,4,1
+143,Aisyah Handayani,88151876468.0,Citayam (dummy),1988-08-20,2026-10-18 20:11:35,8,1
+144,Intan Syahputri,88110374947.0,Rawa Panjang (dummy),1997-06-23,2026-10-11 11:11:57,1,1
+145,Siti Rahmawati,81263798856.0,Susukan (dummy),1982-04-12,2026-10-28 13:38:34,2,1
+146,Mega Kusuma,83862874956.0,Cilebut (dummy),2009-02-16,2026-10-25 14:52:32,5,2
+147,Ratna Kusuma,85733994023.0,Waringin Jaya (dummy),,2026-10-24 17:35:54,9,3
+148,Tia Oktaviani,85769165085.0,Cilebut (dummy),1993-01-16,2026-10-13 10:13:06,3,2
+149,Aisyah Rahmawati,88129091342.0,Bojonggede (dummy),1982-10-03,2026-10-26 09:39:51,8,3
+150,Nadia Ananda,88132121123.0,Rawa Panjang (dummy),,2026-10-25 09:58:56,4,2
+151,Sari Fauziah,83897656278.0,Bojonggede (dummy),2005-03-07,2026-10-03 15:59:31,1,1
+152,Annisa Ananda,88154916640.0,Bojonggede (dummy),1987-05-27,2026-09-29 12:58:21,4,0
+153,Sari Syahputri,88110475366.0,Citayam (dummy),,2026-08-27 10:06:49,1,0
+154,Rina Ananda,85754693089.0,Waringin Jaya (dummy),2009-08-25,2026-10-31 14:03:00,2,1
+155,Yulia Utami,89696595142.0,Pabuaran (dummy),,2026-10-16 19:28:47,7,2
+156,Amelia Oktaviani,85711198222.0,Waringin Jaya (dummy),2008-12-17,2026-10-24 14:33:13,3,2
+157,Fitri Safitri,81225688520.0,Bojonggede (dummy),1980-05-03,2026-10-11 11:58:57,4,1
+158,Khadijah Pratiwi,83823266452.0,Cilebut (dummy),,2026-10-31 11:16:19,5,2
+159,Laila Wulandari,89623449046.0,"Kemang, Bogor (dummy)",1996-08-11,2026-10-31 16:19:17,5,2
+160,Amelia Kusuma,89608419733.0,Citayam (dummy),1992-12-05,2026-10-18 16:38:24,2,2
+161,Yulia Utami,88102052133.0,Susukan (dummy),2007-06-24,2026-10-25 09:03:43,2,2
+162,Maya Fauziah,83888746932.0,Susukan (dummy),2007-01-11,2026-09-09 13:56:49,2,0
+163,Dina Handayani,85722152867.0,"Kemang, Bogor (dummy)",,2026-10-14 15:00:01,4,1
+164,Zahra Wulandari,83832611344.0,Cilebut (dummy),1985-06-19,2026-10-13 18:38:38,3,1
+165,Nur Lestari,81291918783.0,"Kemang, Bogor (dummy)",,2026-10-17 10:28:58,2,1
+166,Ratna Syahputri,85769358067.0,"Kemang, Bogor (dummy)",2009-09-16,2026-10-24 11:05:39,3,2
+167,Fitri Rahmawati,88101944420.0,Rawa Panjang (dummy),1986-01-20,2026-10-17 13:16:33,10,1
+168,Ratna Pratiwi,83839720662.0,"Kemang, Bogor (dummy)",1985-12-14,2026-10-27 09:38:48,1,1
+169,Tia Azzahra,85755388114.0,Waringin Jaya (dummy),,2026-10-04 20:11:18,2,1
+170,Nur Ananda,85755414589.0,Cilebut (dummy),,2026-10-13 13:17:01,7,2
+171,Nabila Oktaviani,81238053231.0,Susukan (dummy),1985-05-10,2026-10-24 10:04:15,6,1
+172,Ratna Lestari,81248074754.0,Susukan (dummy),2003-05-13,2026-09-14 09:40:05,5,0
+173,Salsa Maharani,83820654500.0,Rawa Panjang (dummy),2004-03-21,2026-10-12 11:43:31,4,1
+174,Lestari Syahputri,81283366152.0,Waringin Jaya (dummy),1985-11-10,2026-10-01 18:06:18,2,1
+175,Aisyah Safitri,88142673346.0,"Kemang, Bogor (dummy)",1978-06-05,2026-09-17 09:46:16,10,0
+176,Ratna Pratiwi,81223645174.0,Pabuaran (dummy),1992-11-11,2026-10-01 20:06:01,1,1
+177,Laila Oktaviani,88109375638.0,Rawa Panjang (dummy),1997-05-26,2026-08-30 13:45:25,1,0
+178,Rizka Pratiwi,88190971716.0,Rawa Panjang (dummy),,2026-10-11 15:44:03,1,1
+179,Rizka Safitri,85729309099.0,Citayam (dummy),1984-06-18,2026-10-11 13:51:51,3,1
+180,Fitri Fauziah,83814192484.0,"Kemang, Bogor (dummy)",2005-03-06,2026-10-25 17:09:41,5,2
+181,Nabila Safitri,85788443164.0,"Kemang, Bogor (dummy)",1987-06-12,2026-10-10 16:31:01,1,1
+182,Intan Permata,83872499861.0,Citayam (dummy),1982-10-16,2026-08-20 11:46:11,3,0
+183,Wulan Pratiwi,83853285000.0,Citayam (dummy),1995-01-16,2026-10-05 13:12:13,1,1
+184,Wulan Azzahra,85751392431.0,Waringin Jaya (dummy),,2026-10-25 14:55:06,1,1
+185,Siti Wulandari,85772716572.0,Cilebut (dummy),,2026-10-11 11:31:08,3,1
+186,Annisa Safitri,81266799662.0,Citayam (dummy),,2026-10-18 15:00:39,4,1
+187,Rahma Safitri,88101820402.0,Cilebut (dummy),,2026-10-30 10:28:36,6,2
+188,Putri Ananda,89620076567.0,"Kemang, Bogor (dummy)",1993-10-06,2026-08-07 19:52:00,1,0
+189,Salsa Oktaviani,81293824664.0,Susukan (dummy),2000-12-03,2026-07-16 19:39:08,1,0
+190,Mega Wulandari,81252785937.0,"Kemang, Bogor (dummy)",2006-02-11,2026-09-07 12:30:12,2,0
+191,Annisa Ananda,89648958238.0,Susukan (dummy),1979-10-12,2026-10-31 15:04:53,5,3
+192,Fitri Kusuma,88167712959.0,Bojonggede (dummy),1993-07-16,2026-09-30 11:30:53,4,0
+193,Nadia Ananda,83803648475.0,Cilebut (dummy),,2026-10-11 11:35:47,2,1
+194,Yulia Handayani,88182713906.0,Pabuaran (dummy),,2026-10-24 15:21:39,3,2
+195,Nadia Oktaviani,81229469368.0,Pabuaran (dummy),,2026-10-08 17:05:34,2,1
+196,Nadia Oktaviani,88162490334.0,Waringin Jaya (dummy),1982-08-19,2026-08-02 13:14:14,2,0
+197,Putri Azzahra,89616134413.0,Susukan (dummy),,2026-08-27 17:54:58,1,0
+198,Rina Azzahra,89660857593.0,Bojonggede (dummy),1983-12-13,2026-10-11 15:43:01,2,1
+199,Laila Lestari,81203705377.0,Rawa Panjang (dummy),1997-05-16,2026-10-31 15:11:27,5,2
+200,Aisyah Handayani,83814410124.0,Rawa Panjang (dummy),,2026-07-23 10:25:16,2,0
+201,Rizka Ananda,83844841593.0,Pabuaran (dummy),,2026-10-23 16:34:56,6,2
+202,Ratna Kusuma,85703635600.0,Waringin Jaya (dummy),1982-01-27,2026-10-10 16:59:29,3,1
+203,Wulan Pratiwi,88167387310.0,Rawa Panjang (dummy),,2026-10-31 17:23:37,3,2
+204,Indah Azzahra,89627663701.0,Cilebut (dummy),1992-08-27,2026-10-23 16:08:15,4,2
+205,Nabila Azzahra,83845631086.0,Citayam (dummy),2008-12-12,2026-10-13 12:14:00,3,1
+206,Lestari Safitri,88125986314.0,Cilebut (dummy),1991-08-27,2026-10-17 10:09:46,5,1
+207,Aisyah Kusuma,81222645400.0,"Kemang, Bogor (dummy)",1978-05-10,2026-10-25 14:10:47,2,1
+208,Nabila Safitri,81239889884.0,Waringin Jaya (dummy),2007-02-07,2026-10-19 12:17:40,4,2
+209,Rahma Pratiwi,81213275927.0,Rawa Panjang (dummy),,2026-10-22 17:28:30,3,1
+210,Lestari Utami,89610688440.0,Susukan (dummy),1992-06-01,2026-10-30 17:23:08,4,1
+211,Indah Pratiwi,88102999457.0,Bojonggede (dummy),,2026-10-17 15:31:33,5,1
+212,Laila Handayani,88164302612.0,Waringin Jaya (dummy),2006-12-19,2026-09-12 11:38:30,2,0
+213,Amelia Maharani,85771666682.0,Pabuaran (dummy),,2026-10-21 15:36:48,4,1
+214,Putri Pratiwi,85750388691.0,Citayam (dummy),2003-10-15,2026-10-26 15:23:59,6,2
+215,Hana Utami,88117634778.0,Rawa Panjang (dummy),1996-10-01,2026-09-01 14:25:58,1,0
+216,Eka Lestari,89601341749.0,Rawa Panjang (dummy),,2026-09-16 11:41:08,2,0
+217,Khadijah Permata,83896861961.0,Waringin Jaya (dummy),1997-08-26,2026-10-25 16:55:37,2,1
+218,Khadijah Permata,83856378345.0,Citayam (dummy),,2026-10-14 12:02:52,2,1
+219,Lestari Pratiwi,88164504320.0,Pabuaran (dummy),2007-03-05,2026-10-16 12:59:42,2,1
+220,Dewi Handayani,88177789178.0,Pabuaran (dummy),,2026-10-27 10:01:05,5,1
+221,Indah Permata,89652308304.0,Bojonggede (dummy),1998-05-09,2026-10-26 10:42:12,4,1
+222,Rina Wulandari,89668154062.0,Citayam (dummy),,2026-10-07 16:23:01,2,1
+223,Fitri Handayani,88127746691.0,Bojonggede (dummy),,2026-10-22 09:40:22,2,2
+224,Lestari Rahmawati,85705336043.0,Citayam (dummy),,2026-10-12 16:55:38,2,1
+225,Hana Kusuma,85785950344.0,Rawa Panjang (dummy),2003-11-08,2026-10-04 15:17:45,4,1
+226,Eka Oktaviani,89603243766.0,Citayam (dummy),1982-05-18,2026-10-30 18:40:34,2,2
+227,Fitri Fauziah,85764313247.0,Susukan (dummy),2002-10-13,2026-10-19 10:25:36,5,2
+228,Ratna Handayani,88192369141.0,Rawa Panjang (dummy),1991-09-20,2026-10-25 11:42:36,7,1
+229,Nadia Kusuma,88138464159.0,Rawa Panjang (dummy),2007-09-23,2026-09-25 12:59:10,1,0
+230,Putri Utami,89688150352.0,Bojonggede (dummy),1993-08-07,2026-10-12 17:55:17,1,1
+231,Mega Handayani,83893663207.0,Cilebut (dummy),,2026-10-19 09:06:00,5,2
+232,Annisa Syahputri,89629471092.0,Waringin Jaya (dummy),1991-11-19,2026-10-12 19:14:22,2,1
+233,Sari Safitri,85701856283.0,Cilebut (dummy),1985-10-12,2026-08-24 11:49:31,2,0
+234,Putri Permata,85700761675.0,Bojonggede (dummy),1998-08-05,2026-09-05 10:50:21,1,0
+235,Siti Rahmawati,89661871999.0,Citayam (dummy),,2026-10-16 15:22:32,7,1
+236,Wulan Azzahra,83839588701.0,Susukan (dummy),1981-08-21,2026-10-29 18:51:11,8,3
+237,Rizka Syahputri,85779121369.0,Citayam (dummy),2008-07-08,2026-08-12 10:32:30,1,0
+238,Hana Permata,89629437921.0,Cilebut (dummy),,2026-10-28 10:09:04,4,2
+239,Wulan Rahmawati,88132202680.0,Pabuaran (dummy),1982-06-05,2026-09-11 17:55:03,1,0
+240,Nur Handayani,88105747317.0,Bojonggede (dummy),1980-07-19,2026-09-23 17:20:04,5,0
+241,Maya Rahmawati,81286836248.0,Bojonggede (dummy),2006-06-13,2026-10-31 09:29:20,2,1
+242,Annisa Handayani,88146995129.0,Citayam (dummy),1995-07-09,2026-10-27 18:31:06,8,2
+243,Rina Fauziah,88199195457.0,Citayam (dummy),2008-10-06,2026-09-06 15:21:15,1,0
+244,Zahra Utami,89664183217.0,Waringin Jaya (dummy),2008-11-18,2026-10-31 10:40:36,2,1
+245,Tia Azzahra,88161726451.0,Cilebut (dummy),2002-09-18,2026-10-21 12:11:49,3,1
+246,Rahma Kusuma,85722474748.0,Pabuaran (dummy),1995-05-03,2026-09-29 17:32:55,2,0
+247,Hana Ananda,83809127761.0,Rawa Panjang (dummy),2005-05-27,2026-09-30 15:41:09,7,0
+248,Amelia Fauziah,88116603088.0,"Kemang, Bogor (dummy)",2007-05-22,2026-10-19 13:16:22,4,2
+249,Ratna Maharani,85717027783.0,Waringin Jaya (dummy),1991-06-20,2026-10-15 16:10:20,6,1
+250,Amelia Rahmawati,88155374143.0,Rawa Panjang (dummy),2007-07-23,2026-10-10 17:43:52,6,1
+251,Tia Wulandari,85783964296.0,"Kemang, Bogor (dummy)",,2026-10-04 17:07:59,4,1

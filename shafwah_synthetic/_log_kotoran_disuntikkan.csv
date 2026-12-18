@@ -1,0 +1,27 @@
+lokasi,jumlah_baris,keterangan
+customer_transaction.payment_method,489,"Variasi penulisan: huruf kecil/Title/spasi/singkatan (cash, Qris, 'TRANSFER ', TF, Tunai)"
+customer_transaction.actual_price (missing),23,Nilai kosong -> bisa direkonstruksi dari SUM(item.price)
+customer_transaction.actual_price (outlier x10),13,Salah ketik nol berlebih
+customer_transaction.actual_price (negatif),3,Nilai negatif tidak valid
+customer_transaction.date (format campur),65,Format dd/mm/YYYY HH:MM bercampur dengan YYYY-MM-DD HH:MM:SS
+customer_transaction.date (tahun salah),4,Tahun 2025 di luar periode data
+customer_transaction.employee_id (missing),16,Stylist tidak tercatat (sesuai keluhan interview: nama terapis tidak lengkap) -> bisa diisi dari item
+customer_transaction.employee_id (orphan FK),3,employee_id=99 tidak ada di tabel staff
+customer_transaction.notes,66,Kapital semua + spasi berlebih
+customer_transaction.voucher_discount_amount (null),33,Harusnya default 0 (tabel voucher kosong di DB)
+customer_transaction (duplikat baris persis),26,Baris identik (id sama) akibat ekspor ganda
+customer_transaction_item.price (missing),14,Harga kosong -> bisa diisi dari katalog / actual_price
+customer_transaction_item.price (nol),11,Harga 0 tidak wajar
+customer_transaction_item.treatment_type (case),71,'single'/'package' huruf kecil
+customer_transaction_item.treatment_type (null),28,Tipe kosong -> inferensi dari treatment_id/package_id
+customer_transaction_item.treatment_id (orphan FK),10,id 48-54 tidak ada di master treatment
+customer_transaction_item.employee_id (null),4,Stylist item kosong
+customer_transaction_item (duplikat baris persis),21,Baris identik
+staff.active,3,Boolean campur: True/'t'/'1'/'TRUE'
+customer.phone_number,250,"Format campur: 08xx, +62, 62, dengan strip, spasi awal"
+customer.name,30,Kapitalisasi/spasi tidak konsisten
+customer.birth_date (missing),75,Tanggal lahir kosong (promo ultah tak bisa diterapkan)
+customer.birth_date (format campur),26,dd-mm-YYYY vs YYYY-MM-DD
+customer.birth_date (tidak masuk akal),2,Usia 2 th & >100 th
+customer.visit_count > total_visit_count,25,Inkonsistensi hitungan kunjungan
+customer (orang duplikat),3,"Orang sama terdaftar 2x (nama typo, telepon sama) -> perlu deduplikasi/record linkage"
