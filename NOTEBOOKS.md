@@ -56,6 +56,6 @@ Keluaran: [`output_pengujian/`](output_pengujian/) — [`ringkasan_pengujian.md`
 | [`shafwah_synthetic/`](shafwah_synthetic/) | Dataset mentah yang sengaja dibuat kotor, beserta catatan seluruh kotoran yang disuntikkan |
 | [`seed_shafwah_be/`](seed_shafwah_be/) | Data siap impor ke database `shafwah_be`, lengkap dengan urutan impornya |
 | [`scripts/`](scripts/) | Script generator dataset, revisi penugasan member, dan pembuatan data seed |
-| [`feri/`](feri/) | Output modul komisi dari rekan setim, dipakai sebagai pembanding pada notebook 04 |
+| [`feri/`](aturan_formula_komisi/) | Output modul komisi dari rekan setim, dipakai sebagai pembanding pada notebook 04 |
 
 Penjelasan lengkap, ringkasan angka, dan daftar keterbatasan ada di [README.md](README.md).
