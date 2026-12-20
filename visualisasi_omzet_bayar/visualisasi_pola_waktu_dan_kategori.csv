@@ -1,0 +1,25 @@
+dimensi,kunci,urutan,jumlah_hari_observasi,jumlah_transaksi,jumlah_item,total_omzet_rp,rata_rata_omzet_per_hari_rp,total_komisi_rp,porsi_omzet_persen,catatan_validitas
+KATEGORI_AKTIF,Perawatan Rambut,1,138,1697,1831,70852000,513420,7085200,44.06,"Menu aktif terpetakan (16 Jun–31 Okt 2026, exclude legacy & unknown)"
+KATEGORI_AKTIF,Perawatan Facial Brightening & Anti Aging,2,138,314,317,35710000,258768,1996750,22.21,"Menu aktif terpetakan (16 Jun–31 Okt 2026, exclude legacy & unknown)"
+KATEGORI_AKTIF,Perawatan Badan,3,138,358,362,23185000,168007,2725000,14.42,"Menu aktif terpetakan (16 Jun–31 Okt 2026, exclude legacy & unknown)"
+KATEGORI_AKTIF,PAKET,4,138,107,107,20575000,149094,2078589,12.79,"Menu aktif terpetakan (16 Jun–31 Okt 2026, exclude legacy & unknown)"
+KATEGORI_AKTIF,Perawatan Facial Acne,5,138,116,116,10490000,76014,524500,6.52,"Menu aktif terpetakan (16 Jun–31 Okt 2026, exclude legacy & unknown)"
+HARI_DALAM_MINGGU_AKTIF,Senin,1,19,294,326,19127000,1006684,1711447,11.87,Periode menu aktif (16 Jun–31 Okt 2026)
+HARI_DALAM_MINGGU_AKTIF,Selasa,2,20,308,342,20538000,1026900,1855280,12.74,Periode menu aktif (16 Jun–31 Okt 2026)
+HARI_DALAM_MINGGU_AKTIF,Rabu,3,20,297,337,19670000,983500,1761067,12.21,Periode menu aktif (16 Jun–31 Okt 2026)
+HARI_DALAM_MINGGU_AKTIF,Kamis,4,20,333,373,21692000,1084600,1924253,13.46,Periode menu aktif (16 Jun–31 Okt 2026)
+HARI_DALAM_MINGGU_AKTIF,Jumat,5,20,304,338,19652000,982600,1706368,12.19,Periode menu aktif (16 Jun–31 Okt 2026)
+HARI_DALAM_MINGGU_AKTIF,Sabtu,6,20,448,489,30438000,1521900,2691949,18.89,Periode menu aktif (16 Jun–31 Okt 2026)
+HARI_DALAM_MINGGU_AKTIF,Minggu,7,19,480,534,30032000,1580632,2759675,18.64,Periode menu aktif (16 Jun–31 Okt 2026)
+JAM_OPERASIONAL_VALID,09:00-09:59,9,138,165,187,11282000,81754,993562,7.00,Hanya transaksi jam_valid=True (non-legacy); dilarang pakai data buku lama
+JAM_OPERASIONAL_VALID,10:00-10:59,10,138,313,342,20030000,145145,1791953,12.43,Hanya transaksi jam_valid=True (non-legacy); dilarang pakai data buku lama
+JAM_OPERASIONAL_VALID,11:00-11:59,11,138,314,340,19853000,143862,1862828,12.32,Hanya transaksi jam_valid=True (non-legacy); dilarang pakai data buku lama
+JAM_OPERASIONAL_VALID,12:00-12:59,12,138,252,281,16267000,117877,1479535,10.09,Hanya transaksi jam_valid=True (non-legacy); dilarang pakai data buku lama
+JAM_OPERASIONAL_VALID,13:00-13:59,13,138,135,146,7832000,56754,688397,4.86,Hanya transaksi jam_valid=True (non-legacy); dilarang pakai data buku lama
+JAM_OPERASIONAL_VALID,14:00-14:59,14,138,130,148,9279000,67239,787394,5.76,Hanya transaksi jam_valid=True (non-legacy); dilarang pakai data buku lama
+JAM_OPERASIONAL_VALID,15:00-15:59,15,138,261,296,18139000,131442,1632381,11.26,Hanya transaksi jam_valid=True (non-legacy); dilarang pakai data buku lama
+JAM_OPERASIONAL_VALID,16:00-16:59,16,138,252,285,17146000,124246,1504529,10.64,Hanya transaksi jam_valid=True (non-legacy); dilarang pakai data buku lama
+JAM_OPERASIONAL_VALID,17:00-17:59,17,138,253,281,15958000,115638,1436725,9.90,Hanya transaksi jam_valid=True (non-legacy); dilarang pakai data buku lama
+JAM_OPERASIONAL_VALID,18:00-18:59,18,138,173,189,10803000,78283,967043,6.70,Hanya transaksi jam_valid=True (non-legacy); dilarang pakai data buku lama
+JAM_OPERASIONAL_VALID,19:00-19:59,19,138,118,136,7505000,54384,647373,4.66,Hanya transaksi jam_valid=True (non-legacy); dilarang pakai data buku lama
+JAM_OPERASIONAL_VALID,20:00-20:59,20,138,98,108,7055000,51123,618319,4.38,Hanya transaksi jam_valid=True (non-legacy); dilarang pakai data buku lama
